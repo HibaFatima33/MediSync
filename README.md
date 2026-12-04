@@ -39,6 +39,50 @@ See the [Milestone 2 folder](milestones/Milestone.2.SDI.DWH/) for the report, Po
 
 **Milestone 2 video:** [Watch the recording](milestones/Milestone.2.SDI.DWH/video/Milestone.2.SDI.DWH.Video.mp4).
 
+# Milestone 3 — Inventory, Expiry and Replenishment (IER)
+
+This package builds an Inventory, Expiry and Replenishment data mart and prepares its data for an interactive Power BI dashboard. It uses the supplied medicine master, manufacturing, manufacturer delivery and daily warehouse snapshot files.
+
+## What is included
+
+- `code/ier_pipeline.py` reads the source CSV files, builds DuckDB dimensions and fact tables, checks the data, stores date-based snapshots and exports tables for Power BI.
+- `code/ier_api.py` provides the Windows API called by Airflow running in WSL.
+- `airflow_dags/ier_inventory_refresh_dag.py` runs the four refresh stages in order: prepare the daily snapshot, build the data mart, validate the results and export the Power BI tables.
+- `code/build_snapshot_summary.py` creates a summary of the latest data for the Excel workbooks and report.
+- `code/build_excel_deliverables.py` builds the required DWH and BI Excel workbooks.
+- `code/build_m1_style_ier_workbook.py` formats the DWH workbook using the original Phase 1 workbook as a style reference.
+- `code/build_milestone_report.py` rebuilds the required report PDF (maximum five pages).
+- `sql/ier_dashboard_queries.sql` contains example queries for inventory, expiry and FEFO analysis.
+- `docs/PowerBI.Build.Guide.md` and `docs/PowerBI.Measures.dax` help build the Power BI dashboard.
+- `docs/File.Purpose.Guide.md`, `docs/RUNNING_COMMANDS.md` and `docs/IER.Problem.Statement.And.Assumptions.md` explain the files, run steps and metric assumptions.
+- `data/source/` contains the input CSV files. `data/exports/` contains the tables exported for Power BI.
+
+## Dashboard and Excel workbooks
+
+Power BI Desktop is the interactive business dashboard. The required BI Excel workbook is a separate submission item; it is a simple, formula-based summary of the exported data, not the interactive Power BI report. It has a `Start Here` page and three views: `Inventory`, `Expiry Risk`, and `FEFO & Replenishment`. Supporting data is kept on hidden workbook tabs.
+
+After a pipeline refresh, run `code/build_excel_deliverables.py` to rebuild the Excel workbooks from the latest exports. Open the workbooks in Excel Desktop to recalculate formulas. Refresh the Power BI report separately to load the updated exports.
+
+## Data model
+
+`DimMedicine` and `DimWarehouse` describe medicines and warehouse locations. `DimDate` provides calendar details. `FactInventorySnapshot` stores one row per snapshot date, warehouse and medicine. `FactBatchExpirySnapshot` stores expiry details for individual lots. `FactDeliveryLine` stores delivery lines, and `FactManufacturingOrder` stores manufacturing orders. These tables keep inventory, lot, delivery and manufacturing records at their correct levels of detail.
+
+## Two-refresh demonstration
+
+Run the included Airflow DAG twice and show each run completing successfully. When **Create a demo snapshot** is enabled, the pipeline copies the latest stock quantities to a new snapshot date, marks the new rows as simulated and recalculates days to expiry. This demonstrates the refresh process; the generated snapshot is simulated and does not represent real stock movement.
+
+After each successful Airflow run, refresh Power BI separately and show the new snapshot date or updated values. Follow `docs/RUNNING_COMMANDS.md` for the terminals, Airflow runs and Power BI refresh. Follow `docs/PowerBI.Build.Guide.md` for dashboard setup.
+
+## Submission files
+
+- `Milestone.3.IER.DWH.Excel.xlsx` — the IER data warehouse design workbook, using the Phase 1 workbook as a visual template.
+- `Milestone.3.IER.BI.Excel.xlsx` — the separate required BI Excel workbook with formula-based summaries.
+- `Milestone.3.Report.pdf` — the project report, no more than five pages.
+- `video/Milestone.3.IER.DWH.BI.Video.Script.md` — the recording script split between Hiba and Bilqees.
+- `video/Milestone.3.IER.DWH.BI.Video.Placeholder.txt` — replace this placeholder with the final video, up to five minutes.
+- The saved Power BI report (`.pbix`) — include the finished interactive dashboard with the submission.
+
+
 ## Run the Project
 
 See [RUNNING_COMMANDS.md](RUNNING_COMMANDS.md) for setup and execution instructions.
