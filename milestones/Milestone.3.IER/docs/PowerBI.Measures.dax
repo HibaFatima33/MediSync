@@ -1,0 +1,23 @@
+Total Available Packs = SUM(FactInventorySnapshot[AvailableQuantityPacks])
+
+Closing Stock Packs = SUM(FactInventorySnapshot[ClosingQuantityPacks])
+
+Stockout Pairs = CALCULATE(DISTINCTCOUNT(FactInventorySnapshot[WarehouseMedicineKey]), FactInventorySnapshot[StockoutRiskBand] = "Stockout")
+
+Reorder Now Pairs = CALCULATE(DISTINCTCOUNT(FactInventorySnapshot[WarehouseMedicineKey]), FactInventorySnapshot[StockoutRiskBand] = "Reorder now")
+
+Suggested Replenishment Packs = SUM(FactInventorySnapshot[SuggestedReplenishmentPacks])
+
+FEFO Compliance % = DIVIDE(SUM(FactInventorySnapshot[FEFOCompliantLotCount]), SUM(FactInventorySnapshot[FEFOObservedLotCount]))
+
+Expired Inventory Value USD = CALCULATE(SUM(FactBatchExpirySnapshot[FinancialAtRiskValueUSD]), FactBatchExpirySnapshot[ExpiryBucket] = "Expired")
+
+Near Expiry Value USD = CALCULATE(SUM(FactBatchExpirySnapshot[FinancialAtRiskValueUSD]), FactBatchExpirySnapshot[ExpiryBucket] IN {"0-30 days", "31-60 days", "61-90 days"})
+
+Near Expiry Packs = CALCULATE(SUM(FactBatchExpirySnapshot[AtRiskPacks]), FactBatchExpirySnapshot[ExpiryBucket] IN {"0-30 days", "31-60 days", "61-90 days"})
+
+Warehouse Capacity Utilization % = DIVIDE(SUM(FactInventorySnapshot[ClosingQuantityPacks]), SUMX(VALUES(DimWarehouse[WarehouseID]), CALCULATE(MAX(DimWarehouse[WarehouseCapacityPacks]))))
+
+Inbound Packs = SUM(FactDeliveryLine[ReceivedQuantityPacks])
+
+Inbound OTIF % = DIVIDE(CALCULATE(COUNTROWS(FactDeliveryLine), FactDeliveryLine[OTIFFlag] = "Y"), COUNTROWS(FactDeliveryLine))

@@ -1,0 +1,6 @@
+duckdb>=1.4,<2.0
+openpyxl>=3.1,<4.0
+reportlab>=4.0,<5.0
+
+# Airflow runs in the existing WSL environment and calls the Windows API.
+# No Airflow package is needed inside the local pipeline environment.

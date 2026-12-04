@@ -1,0 +1,4 @@
+data/runtime/
+data/exports/*.csv
+data/exports/*.json
+!data/exports/.gitkeep
