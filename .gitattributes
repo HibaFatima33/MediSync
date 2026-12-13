@@ -1,7 +1,7 @@
-
 # Keep submitted documents and recordings binary.
 *.pdf binary
 *.xlsx binary
 *.docx binary
 *.pbix binary
 *.mp4 binary
+milestones/Milestone.4.EET/video/Milestone.4.EET.DWH.BI.Video.mp4 filter=lfs diff=lfs merge=lfs -text

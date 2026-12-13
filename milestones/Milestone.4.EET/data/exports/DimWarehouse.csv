@@ -1,0 +1,7 @@
+WarehouseID,WarehouseName,City,State,CountryCode
+WH002,Midwest Distribution Center,Joliet,IL,US
+WH006,New England Cold Chain Hub,Worcester,MA,US
+WH004,Western Distribution Center,Ontario,CA,US
+WH003,Southern Distribution Center,Dallas,TX,US
+WH005,Southeast Distribution Center,Atlanta,GA,US
+WH001,Northeast Distribution Center,Allentown,PA,US

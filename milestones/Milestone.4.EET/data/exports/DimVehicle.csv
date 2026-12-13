@@ -1,0 +1,6 @@
+VehicleID,CarrierName,TransportMode,TemperatureMonitoringRequiredFlag
+CAR05,Continental Pharma Transport,Road,N
+CAR03,MedExpress Air Cargo,Air,N
+CAR02,BlueLine Healthcare Freight,Road,N
+CAR01,NorthStar Medical Logistics,Road,N
+CAR04,SecureCold Transport,Refrigerated road,N

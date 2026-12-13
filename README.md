@@ -82,7 +82,21 @@ After each successful Airflow run, refresh Power BI separately and show the new 
 - `video/Milestone.3.IER.DWH.BI.Video.Placeholder.txt` — replace this placeholder with the final video, up to five minutes.
 - The saved Power BI report (`.pbix`) — include the finished interactive dashboard with the submission.
 
+## Phase 3: End-to-End Traceability and Cold-Chain Performance (Milestone 4)
+
+The traceability mart connects IoT sensor readings with medicine storage limits, warehouse locations and delivery records. It flags temperature and humidity excursions, summarizes readings by hour, and reports delivery OTIF and freight cost.
+
+The `traceability_streaming_refresh` Airflow DAG is scheduled for one-minute micro-batches and has four tasks: ingest a telemetry batch, build the DuckDB mart, validate excursion and delivery metrics, and export tables for Power BI. Refresh Power BI Desktop after each successful run to show the new readings.
+
+See the [Milestone 4 EET folder](milestones/Milestone.4.EET/) for the DWH and BI workbooks, report, Power BI file, source code, run steps, and demo.
+
+**Milestone 4 report:** [Open the report](milestones/Milestone.4.EET/Milestone.4.Report.pdf).
+
+**Milestone 4 video:** [Watch the demo](milestones/Milestone.4.EET/video/Milestone.4.EET.DWH.BI.Video.mp4).
+
+**Data note:** The current package includes the medicine, delivery and warehouse sources but not the official `07_iot_streaming_data.csv`. The DAG can create clearly labeled simulated sensor batches for demonstrating two refreshes. Do not present these generated readings as real sensor events. Add the official IoT CSV when available.
 
 ## Run the Project
 
 See [RUNNING_COMMANDS.md](RUNNING_COMMANDS.md) for setup and execution instructions.
+
