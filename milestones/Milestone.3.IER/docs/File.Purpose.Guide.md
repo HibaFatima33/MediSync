@@ -20,7 +20,6 @@
 | `data/exports/Fact*.csv` | Inventory, lot-expiry, delivery and manufacturing tables to import into Power BI. |
 | `data/exports/workbook_content.json` | Latest counts and summary values used by the Excel and PDF rebuild scripts. |
 | `sql/ier_dashboard_queries.sql` | SQL for stock risk, near-expiry value and FEFO compliance. |
-| `docs/PowerBI.Build.Guide.md` | Power BI model, measures, dashboard pages and refresh notes. |
 | `docs/PowerBI.Measures.dax` | DAX measures for Power BI Desktop. |
 | `docs/RUNNING_COMMANDS.md` | Windows, WSL, API and Airflow run steps. |
 | `docs/IER.Problem.Statement.And.Assumptions.md` | Problem definition, metric logic and data limitations. |
@@ -34,4 +33,3 @@
 | `Milestone.3.Report.pdf` | Five-page plum report with the fact constellation, a separate page for each Power BI dashboard, chart explanations, data-engineering analysis, problems/solutions and refresh evidence. |
 | `video/Milestone.3.IER.DWH.BI.Video.Script.md` | Easy English recording script split into Hiba and Bilqees sections, with commands and screens. |
 | `video/Milestone.3.IER.DWH.BI.Video.Placeholder.txt` | Reminder to record and add the final video, maximum five minutes. |
-
