@@ -1,0 +1,7 @@
+WarehouseID,WarehouseName,City,State,CountryCode,WarehouseCapacityPacks,WarehouseActivityStatus,AvailableInMarts
+WH001,Northeast Distribution Center,Allentown,PA,US,650000.0,Receive and putaway,"EET, IER"
+WH002,Midwest Distribution Center,Joliet,IL,US,800000.0,Receive and putaway,"EET, IER"
+WH003,Southern Distribution Center,Dallas,TX,US,900000.0,Receive and putaway,"EET, IER"
+WH005,Southeast Distribution Center,Atlanta,GA,US,680000.0,Receive and putaway,"EET, IER"
+WH006,New England Cold Chain Hub,Worcester,MA,US,280000.0,Receive and putaway,"EET, IER"
+WH004,Western Distribution Center,Ontario,CA,US,720000.0,Receive and putaway,"EET, IER"

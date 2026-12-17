@@ -1,0 +1,91 @@
+classDiagram
+direction LR
+class DimEnterpriseMedicine {
+  +MedicineID PK
+  GenericName
+  TherapeuticClass
+  ColdChainFlag
+  StorageLimits
+}
+class DimEnterpriseDate {
+  +DateKey PK
+  YearMonth
+  CalendarYear
+}
+class DimEnterpriseWarehouse {
+  +WarehouseID PK
+  WarehouseName
+  State
+  Capacity
+}
+class DimEnterprisePharmacy { +PharmacyID PK; PharmacyName; PharmacyType }
+class DimEnterpriseHospital { +HospitalID PK; HospitalName; HospitalType }
+class DimEnterpriseVehicle { +VehicleID PK; CarrierName; TransportMode }
+class DimEnterpriseDevice { +DeviceID PK; WarehouseID FK; WarehouseZoneID }
+class DimEnterpriseLocation { +LocationKey PK; City; State; CountryCode }
+class DimEnterpriseSalesProfile { +SalesProfileKey PK; SalesChannel; SaleStatus }
+class DimEnterpriseDemandStatus { +DemandStatusKey PK; RequestStatus; FormularyStatus }
+class FactPharmacySales { +SalesKey PK; SalesDate; NetSalesAmountUSD; QuantitySoldPacks }
+class FactHospitalDemand { +DemandKey PK; DemandDate; RequestedPacks; UnfulfilledPacks }
+class FactInventorySnapshot { SnapshotDate; AvailablePacks; ReorderPointPacks; RiskBand }
+class FactBatchExpirySnapshot { SnapshotDate; ExpiryDate; AtRiskPacks; FinancialAtRiskValueUSD }
+class FactDeliveryLine { +DeliveryLineKey PK; ShipmentID; ShippedPacks; ReceivedPacks }
+class FactManufacturingOrder { +ManufacturingOrderID PK; ReleasedPacks; YieldPct }
+class FactTelemetryReading { +SensorReadingID PK; EventTimestampUTC; TemperatureC; HumidityPct; ExcursionFlags }
+class FactHourlyThermalExposure { EventHourUTC; ReadingCount; AverageTemperature; BreachCounts }
+class FactDeliveryPerformance { ShipmentID; LineNumber; FreightCostUSD; CalculatedOTIFFlag }
+class FactEnterpriseStockPosition { BaselineAvailablePacks; SimulationNetChangePacks; CurrentRiskBand }
+class FactEnterpriseSimulationEvent { +EventID PK; EventType; QuantityDeltaPacks; SimulationFlag }
+class FactPipelineRun { RunID; PhaseName; TableName; RowCount; CountQuerySeconds }
+class FactEnterpriseRun { +RunID PK; DurationSeconds; SLAStatus; SimulationEvents }
+
+DimEnterpriseMedicine "1" --> "*" FactPharmacySales : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactHospitalDemand : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactInventorySnapshot : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactBatchExpirySnapshot : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactDeliveryLine : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactManufacturingOrder : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactTelemetryReading : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactHourlyThermalExposure : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactDeliveryPerformance : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactEnterpriseStockPosition : MedicineID
+DimEnterpriseMedicine "1" --> "*" FactEnterpriseSimulationEvent : MedicineID
+DimEnterpriseDate "1" --> "*" FactPharmacySales : SalesDate
+DimEnterpriseDate "1" --> "*" FactHospitalDemand : DemandDate
+DimEnterpriseDate "1" --> "*" FactInventorySnapshot : SnapshotDate
+DimEnterpriseDate "1" --> "*" FactBatchExpirySnapshot : SnapshotDate
+DimEnterpriseDate "1" --> "*" FactDeliveryLine : DispatchDate
+DimEnterpriseDate "1" --> "*" FactManufacturingOrder : OrderDate
+DimEnterpriseDate "1" --> "*" FactTelemetryReading : EventDate
+DimEnterpriseDate "1" --> "*" FactHourlyThermalExposure : EventDate
+DimEnterpriseDate "1" --> "*" FactDeliveryPerformance : DispatchDate
+DimEnterpriseDate "1" --> "*" FactEnterpriseSimulationEvent : EventDate
+DimEnterpriseDate "1" --> "*" FactEnterpriseStockPosition : BaselineSnapshotDate
+DimEnterpriseWarehouse "1" --> "*" FactInventorySnapshot : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactBatchExpirySnapshot : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactDeliveryLine : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactTelemetryReading : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactHourlyThermalExposure : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactDeliveryPerformance : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactEnterpriseStockPosition : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" FactEnterpriseSimulationEvent : WarehouseID
+DimEnterpriseWarehouse "1" --> "*" DimEnterpriseDevice : WarehouseID
+DimEnterpriseVehicle "1" --> "*" FactTelemetryReading : VehicleID
+DimEnterpriseVehicle "1" --> "*" FactDeliveryPerformance : VehicleID
+DimEnterpriseVehicle "1" --> "*" FactEnterpriseSimulationEvent : VehicleID
+DimEnterpriseDevice "1" --> "*" FactTelemetryReading : DeviceID
+DimEnterprisePharmacy "1" --> "*" FactPharmacySales : PharmacyID
+DimEnterpriseHospital "1" --> "*" FactHospitalDemand : HospitalID
+DimEnterpriseSalesProfile "1" --> "*" FactPharmacySales : SalesProfileKey
+DimEnterpriseDemandStatus "1" --> "*" FactHospitalDemand : DemandStatusKey
+DimEnterpriseLocation "1" --> "*" DimEnterprisePharmacy : LocationKey
+DimEnterpriseLocation "1" --> "*" DimEnterpriseHospital : LocationKey
+
+note for FactPharmacySales "SDI transaction grain"
+note for FactHospitalDemand "SDI hospital medicine month grain"
+note for FactInventorySnapshot "IER one warehouse, medicine and snapshot date"
+note for FactBatchExpirySnapshot "IER one warehouse lot and snapshot date"
+note for FactTelemetryReading "EET one sensor event; simulated events are labeled"
+note for FactEnterpriseSimulationEvent "Five parallel demo streams: production, receipt, stock, sale and IoT"
+note for FactPipelineRun "Read-only row-count health across source mart tables"
+note for FactEnterpriseRun "One row per successful enterprise build with its duration and SLA result"

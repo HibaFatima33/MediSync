@@ -1,0 +1,13 @@
+HospitalID,HospitalName,HospitalType,TraumaLevel,LicensedBeds,ICUBeds,BedSizeBand,AverageOccupancyRatePct,LocationKey
+HOSP003,Metro Specialty Institute,Specialty Hospital,None,310,38,Medium,82.0000,15
+HOSP007,Texas Central Hospital,General Hospital,Level II,690,74,Large,72.0000,6
+HOSP008,Gulf Coast Medical Center,Academic Medical Center,None,780,90,Large,79.0000,10
+HOSP010,Desert Valley Hospital,Community Hospital,Level II,360,34,Medium,74.0000,11
+HOSP011,Southeast Regional Medical Center,General Hospital,None,640,70,Large,81.0000,1
+HOSP012,Coastal Care Hospital,Community Hospital,None,330,30,Medium,69.0000,13
+HOSP009,Pacific University Hospital,Academic Medical Center,Level I,920,110,Large,86.0000,12
+HOSP001,University Medical Center,Academic Medical Center,Level I,850,96,Large,68.0000,16
+HOSP006,Great Lakes Medical Center,General Hospital,None,610,68,Large,84.0000,8
+HOSP004,New England Teaching Hospital,Academic Medical Center,Level II,740,82,Large,70.0000,2
+HOSP002,Mercy Regional Hospital,General Hospital,None,520,54,Medium,75.0000,17
+HOSP005,Lakeside Community Hospital,Community Hospital,Level I,280,24,Small,77.0000,4

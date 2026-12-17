@@ -1,0 +1,7 @@
+DeviceID,WarehouseID,WarehouseZoneID,DeviceType
+DEV-WH003-01,WH003,WH003-AMB-09,Telemetry sensor
+DEV-WH005-01,WH005,WH005-AMB-08,Telemetry sensor
+DEV-WH001-01,WH001,WH001-AMB-08,Telemetry sensor
+DEV-WH006-01,WH006,WH006-COLD-07,Telemetry sensor
+DEV-WH002-01,WH002,WH002-AMB-12,Telemetry sensor
+DEV-WH004-01,WH004,WH004-AMB-04,Telemetry sensor

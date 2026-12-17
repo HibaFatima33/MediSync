@@ -1,0 +1,61 @@
+Net Sales USD = SUM(FactPharmacySales[NetSalesAmountUSD])
+
+Units Sold Packs = SUM(FactPharmacySales[QuantitySoldPacks])
+
+Hospital Demand Packs = SUM(FactHospitalDemand[RequestedQuantityPacks])
+
+Unfulfilled Demand Packs = SUM(FactHospitalDemand[UnfulfilledDemandPacks])
+
+Current Available Packs = SUM(FactEnterpriseStockPosition[AvailablePacksAfterSimulation])
+
+Suggested Replenishment Packs = SUM(FactEnterpriseStockPosition[SuggestedReplenishmentPacks])
+
+Stockout or Reorder Pairs =
+CALCULATE(
+    COUNTROWS(FactEnterpriseStockPosition),
+    FactEnterpriseStockPosition[InventoryRiskBand] IN {"Stockout", "Reorder now"}
+)
+
+Near Expiry Value USD = SUM(FactBatchExpirySnapshot[FinancialAtRiskValueUSD])
+
+FEFO Compliance % =
+DIVIDE(
+    SUM(FactInventorySnapshot[FEFOCompliantLotCount]),
+    SUM(FactInventorySnapshot[FEFOObservedLotCount]),
+    0
+)
+
+Temperature Breaches =
+CALCULATE(COUNTROWS(FactTelemetryReading), FactTelemetryReading[TemperatureExcursionFlag] = TRUE())
+
+Humidity Breaches =
+CALCULATE(COUNTROWS(FactTelemetryReading), FactTelemetryReading[HumidityExcursionFlag] = TRUE())
+
+Affected Shipments =
+CALCULATE(
+    DISTINCTCOUNT(FactTelemetryReading[ShipmentID]),
+    FactTelemetryReading[TemperatureExcursionFlag] = TRUE()
+        || FactTelemetryReading[HumidityExcursionFlag] = TRUE()
+)
+
+Calculated OTIF % =
+DIVIDE(
+    CALCULATE(COUNTROWS(FactDeliveryPerformance), FactDeliveryPerformance[CalculatedOTIFFlag] = TRUE()),
+    COUNTROWS(FactDeliveryPerformance),
+    0
+)
+
+Freight USD = SUM(FactDeliveryPerformance[FreightCostUSD])
+
+Simulated Operation Events =
+CALCULATE(
+    COUNTROWS(FactEnterpriseSimulationEvent),
+    FactEnterpriseSimulationEvent[SimulationFlag] = "Y"
+)
+
+Enterprise Refreshes = COUNTROWS(FactEnterpriseRun)
+
+Latest Enterprise Refresh = MAX(FactEnterpriseRun[FinishedAtUTC])
+
+Refreshes Over SLA =
+CALCULATE(COUNTROWS(FactEnterpriseRun), FactEnterpriseRun[SLAStatus] = "Over SLA")

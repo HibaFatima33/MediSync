@@ -1,0 +1,313 @@
+// Enterprise fact constellation: source facts remain separate and share dimensions.
+// Use natural business keys across marts. Never join facts directly.
+Table DimEnterpriseMedicine {
+  MedicineID varchar [pk]
+  GenericName varchar
+  TherapeuticClass varchar
+  DiseaseCategory varchar
+  DosageForm varchar
+  Strength varchar
+  PackSize int
+  ColdChainFlag varchar
+  StorageMinTempC decimal
+  StorageMaxTempC decimal
+  MaxHumidityPct decimal
+  ShelfLifeMonths int
+  UnitManufacturingCostUSD decimal
+  WholesalePriceUSD decimal
+  RecommendedRetailPriceUSD decimal
+  GTIN14 varchar
+  InternalSKU varchar
+  PreferredAttributeSource varchar
+}
+Table DimEnterpriseDate {
+  DateKey date [pk]
+  CalendarYear int
+  CalendarQuarter int
+  MonthNumber int
+  MonthName varchar
+  YearMonth varchar
+  DayOfMonth int
+  DayOfWeek varchar
+}
+Table DimEnterpriseWarehouse {
+  WarehouseID varchar [pk]
+  WarehouseName varchar
+  City varchar
+  State varchar
+  CountryCode varchar
+  WarehouseCapacityPacks decimal
+  WarehouseActivityStatus varchar
+  AvailableInMarts varchar
+}
+Table DimEnterpriseVehicle {
+  VehicleID varchar [pk]
+  CarrierName varchar
+  TransportMode varchar
+  TemperatureMonitoringRequiredFlag varchar
+}
+Table DimEnterpriseDevice {
+  DeviceID varchar [pk]
+  WarehouseID varchar
+  WarehouseZoneID varchar
+  DeviceType varchar
+}
+Table DimEnterprisePharmacy {
+  PharmacyID varchar [pk]
+  PharmacyName varchar
+  PharmacyType varchar
+  HospitalID varchar
+  PharmacyGLN varchar
+  LocationKey int
+}
+Table DimEnterpriseHospital {
+  HospitalID varchar [pk]
+  HospitalName varchar
+  HospitalType varchar
+  TraumaLevel varchar
+  LicensedBeds int
+  ICUBeds int
+  BedSizeBand varchar
+  AverageOccupancyRatePct decimal
+  LocationKey int
+}
+Table DimEnterpriseLocation {
+  LocationKey int [pk]
+  City varchar
+  State varchar
+  CountryCode varchar
+}
+Table DimEnterpriseSalesProfile {
+  SalesProfileKey int [pk]
+  SalesChannel varchar
+  SaleStatus varchar
+  PromotionCode varchar
+}
+Table DimEnterpriseDemandStatus {
+  DemandStatusKey int [pk]
+  MedicationRequestStatus varchar
+  FormularyStatus varchar
+}
+
+Table FactPharmacySales {
+  SalesKey bigint [pk]
+  MedicineID varchar
+  PharmacyID varchar
+  WarehouseID varchar
+  SalesDate date
+  BatchExpiryDate date
+  SalesTransactionID varchar
+  QuantitySoldPacks int
+  ReturnedQuantityPacks int
+  NetSalesAmountUSD decimal
+  GrossMarginUSD decimal
+  SalesChannel varchar
+  SaleStatus varchar
+}
+Table FactHospitalDemand {
+  DemandKey bigint [pk]
+  MedicineID varchar
+  HospitalID varchar
+  DemandDate date
+  RequestedQuantityPacks int
+  ForecastDemandPacks int
+  UnfulfilledDemandPacks int
+  ConsumedQuantityPacks int
+  StockoutDays int
+  ServiceLevelPct decimal
+}
+Table FactInventorySnapshot {
+  SnapshotDate date
+  MedicineID varchar
+  WarehouseID varchar
+  AvailableQuantityPacks decimal
+  ClosingQuantityPacks decimal
+  ReorderPointPacks decimal
+  SuggestedReplenishmentPacks decimal
+  StockoutRiskBand varchar
+  FEFOCompliancePct decimal
+  SnapshotSimulationFlag varchar
+  indexes { (SnapshotDate,MedicineID,WarehouseID) [pk] }
+}
+Table FactBatchExpirySnapshot {
+  InventorySnapshotID varchar
+  SnapshotDate date
+  MedicineID varchar
+  WarehouseID varchar
+  WarehouseLotID varchar
+  BatchExpiryDate date
+  DaysRemainingShelfLife int
+  ExpiryBucket varchar
+  AtRiskPacks int
+  FinancialAtRiskValueUSD decimal
+  FEFOComplianceFlag varchar
+  SnapshotSimulationFlag varchar
+}
+Table FactDeliveryLine {
+  DeliveryLineKey varchar [pk]
+  ShipmentID varchar
+  MedicineID varchar
+  WarehouseID varchar
+  DispatchDate date
+  PromisedDeliveryDate date
+  ActualDeliveryDate date
+  ShippedQuantityPacks int
+  ReceivedQuantityPacks int
+  FreightCostUSD decimal
+  OTIFFlag varchar
+}
+Table FactManufacturingOrder {
+  ManufacturingOrderID varchar [pk]
+  ProductionBatchID varchar
+  MedicineID varchar
+  OrderDate date
+  ExpiryDate date
+  PlannedQuantityPacks int
+  ReleasedQuantityPacks int
+  RejectedQuantityPacks int
+  YieldPct decimal
+  CostPerReleasedPackUSD decimal
+}
+Table FactTelemetryReading {
+  SensorReadingID varchar [pk]
+  EventTimestampUTC datetime
+  DeviceID varchar
+  VehicleID varchar
+  WarehouseID varchar
+  MedicineID varchar
+  ShipmentID varchar
+  TemperatureC decimal
+  HumidityPct decimal
+  TemperatureExcursionFlag boolean
+  HumidityExcursionFlag boolean
+  SimulationFlag varchar
+}
+Table FactHourlyThermalExposure {
+  EventHourUTC datetime
+  WarehouseID varchar
+  VehicleID varchar
+  MedicineID varchar
+  ReadingCount int
+  AvgTemperatureC decimal
+  MaxTemperatureC decimal
+  AvgHumidityPct decimal
+  TemperatureExcursionCount int
+  HumidityExcursionCount int
+  AnyExcursionFlag boolean
+  SimulationFlag varchar
+  indexes {(EventHourUTC,WarehouseID,MedicineID) [pk]}
+}
+Table FactDeliveryPerformance {
+  ShipmentID varchar
+  LineNumber int
+  MedicineID varchar
+  WarehouseID varchar
+  VehicleID varchar
+  DispatchDate date
+  PromisedDeliveryDate date
+  ActualDeliveryDate date
+  ShippedQuantityPacks decimal
+  ReceivedQuantityPacks decimal
+  FreightCostUSD decimal
+  CalculatedOTIFFlag boolean
+  indexes {(ShipmentID,LineNumber) [pk]}
+}
+Table FactEnterpriseStockPosition {
+  BaselineSnapshotDate date
+  MedicineID varchar
+  WarehouseID varchar
+  BaselineAvailablePacks decimal
+  SimulationNetChangePacks decimal
+  AvailablePacksAfterSimulation decimal
+  SuggestedReplenishmentPacks decimal
+  InventoryRiskBand varchar
+  FEFOCompliancePct decimal
+  SimulationFlag varchar
+  indexes {(BaselineSnapshotDate,MedicineID,WarehouseID) [pk]}
+}
+Table FactEnterpriseSimulationEvent {
+  EventID varchar [pk]
+  EventTimestampUTC datetime
+  EventType varchar
+  SourceMart varchar
+  SourceRecordID varchar
+  MedicineID varchar
+  WarehouseID varchar
+  VehicleID varchar
+  ShipmentID varchar
+  QuantityDeltaPacks decimal
+  QuantityPacks decimal
+  AmountUSD decimal
+  TemperatureC decimal
+  HumidityPct decimal
+  TemperatureExcursionFlag boolean
+  SimulationFlag varchar
+  SimulationBatchID varchar
+}
+Table FactPipelineRun {
+  RunID varchar
+  PhaseName varchar
+  TableName varchar
+  RunStatus varchar
+  RowCount bigint
+  StartedAtUTC datetime
+  FinishedAtUTC datetime
+  CountQuerySeconds decimal
+  Notes varchar
+  indexes {(RunID,PhaseName,TableName) [pk]}
+}
+Table FactEnterpriseRun {
+  RunID varchar [pk]
+  StartedAtUTC datetime
+  FinishedAtUTC datetime
+  DurationSeconds decimal
+  RunStatus varchar
+  SLATargetSeconds decimal
+  SLAStatus varchar
+  SimulationEvents bigint
+  SourceMarts varchar
+}
+
+// Shared-dimension relationships. The pipeline creates the same natural keys in each fact.
+Ref: DimEnterpriseMedicine.MedicineID < FactPharmacySales.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactHospitalDemand.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactInventorySnapshot.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactBatchExpirySnapshot.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactDeliveryLine.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactManufacturingOrder.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactTelemetryReading.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactHourlyThermalExposure.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactDeliveryPerformance.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactEnterpriseStockPosition.MedicineID
+Ref: DimEnterpriseMedicine.MedicineID < FactEnterpriseSimulationEvent.MedicineID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactInventorySnapshot.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactBatchExpirySnapshot.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactDeliveryLine.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactTelemetryReading.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactHourlyThermalExposure.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactDeliveryPerformance.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactEnterpriseStockPosition.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < FactEnterpriseSimulationEvent.WarehouseID
+Ref: DimEnterpriseWarehouse.WarehouseID < DimEnterpriseDevice.WarehouseID
+Ref: DimEnterpriseVehicle.VehicleID < FactTelemetryReading.VehicleID
+Ref: DimEnterpriseVehicle.VehicleID < FactDeliveryPerformance.VehicleID
+Ref: DimEnterpriseVehicle.VehicleID < FactEnterpriseSimulationEvent.VehicleID
+Ref: DimEnterpriseDevice.DeviceID < FactTelemetryReading.DeviceID
+Ref: DimEnterprisePharmacy.PharmacyID < FactPharmacySales.PharmacyID
+Ref: DimEnterpriseHospital.HospitalID < FactHospitalDemand.HospitalID
+Ref: DimEnterpriseSalesProfile.SalesProfileKey < FactPharmacySales.SalesProfileKey
+Ref: DimEnterpriseDemandStatus.DemandStatusKey < FactHospitalDemand.DemandStatusKey
+Ref: DimEnterpriseLocation.LocationKey < DimEnterprisePharmacy.LocationKey
+Ref: DimEnterpriseLocation.LocationKey < DimEnterpriseHospital.LocationKey
+// Date roles: use the matching date column from each fact. Keep secondary date roles inactive.
+Ref: DimEnterpriseDate.DateKey < FactPharmacySales.SalesDate
+Ref: DimEnterpriseDate.DateKey < FactHospitalDemand.DemandDate
+Ref: DimEnterpriseDate.DateKey < FactInventorySnapshot.SnapshotDate
+Ref: DimEnterpriseDate.DateKey < FactBatchExpirySnapshot.SnapshotDate
+Ref: DimEnterpriseDate.DateKey < FactDeliveryLine.DispatchDate
+Ref: DimEnterpriseDate.DateKey < FactManufacturingOrder.OrderDate
+Ref: DimEnterpriseDate.DateKey < FactTelemetryReading.EventTimestampUTC
+Ref: DimEnterpriseDate.DateKey < FactHourlyThermalExposure.EventHourUTC
+Ref: DimEnterpriseDate.DateKey < FactDeliveryPerformance.DispatchDate
+Ref: DimEnterpriseDate.DateKey < FactEnterpriseSimulationEvent.EventTimestampUTC
+Ref: DimEnterpriseDate.DateKey < FactEnterpriseStockPosition.BaselineSnapshotDate

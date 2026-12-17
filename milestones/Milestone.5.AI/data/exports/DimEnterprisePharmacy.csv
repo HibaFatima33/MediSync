@@ -1,0 +1,61 @@
+PharmacyID,PharmacyName,PharmacyType,HospitalID,PharmacyGLN,LocationKey
+PHR005,Clarity Medical Center Pharmacy 05,Hospital Pharmacy,HOSP005,0950600300058,9
+PHR050,Community Care Pharmacy 50,Independent Pharmacy,"",0950600300508,11
+PHR002,Clarity Medical Center Pharmacy 02,Hospital Pharmacy,HOSP002,0950600300027,17
+PHR030,WellSpring Pharmacy 30,Chain Pharmacy,"",0950600300300,12
+PHR057,Community Care Pharmacy 57,Independent Pharmacy,"",0950600300577,15
+PHR028,WellSpring Pharmacy 28,Chain Pharmacy,"",0950600300287,10
+PHR043,Community Care Pharmacy 43,Independent Pharmacy,"",0950600300430,8
+PHR008,Clarity Medical Center Pharmacy 08,Hospital Pharmacy,HOSP008,0950600300089,5
+PHR042,Community Care Pharmacy 42,Independent Pharmacy,"",0950600300423,4
+PHR037,WellSpring Pharmacy 37,Chain Pharmacy,"",0950600300379,16
+PHR009,Clarity Medical Center Pharmacy 09,Hospital Pharmacy,HOSP009,0950600300096,6
+PHR023,WellSpring Pharmacy 23,Chain Pharmacy,"",0950600300232,9
+PHR040,WellSpring Pharmacy 40,Chain Pharmacy,"",0950600300409,2
+PHR056,Community Care Pharmacy 56,Independent Pharmacy,"",0950600300560,17
+PHR052,Community Care Pharmacy 52,Independent Pharmacy,"",0950600300522,13
+PHR012,Clarity Medical Center Pharmacy 12,Hospital Pharmacy,HOSP012,0950600300126,12
+PHR019,WellSpring Pharmacy 19,Chain Pharmacy,"",0950600300195,16
+PHR006,Clarity Medical Center Pharmacy 06,Hospital Pharmacy,HOSP006,0950600300065,4
+PHR036,WellSpring Pharmacy 36,Chain Pharmacy,"",0950600300362,14
+PHR038,WellSpring Pharmacy 38,Chain Pharmacy,"",0950600300386,17
+PHR007,Clarity Medical Center Pharmacy 07,Hospital Pharmacy,HOSP007,0950600300072,8
+PHR026,WellSpring Pharmacy 26,Chain Pharmacy,"",0950600300263,5
+PHR025,WellSpring Pharmacy 25,Chain Pharmacy,"",0950600300256,8
+PHR013,WellSpring Pharmacy 13,Chain Pharmacy,"",0950600300133,18
+PHR048,Community Care Pharmacy 48,Independent Pharmacy,"",0950600300485,12
+PHR011,Clarity Medical Center Pharmacy 11,Hospital Pharmacy,HOSP011,0950600300119,7
+PHR035,WellSpring Pharmacy 35,Chain Pharmacy,"",0950600300355,3
+PHR034,WellSpring Pharmacy 34,Chain Pharmacy,"",0950600300348,13
+PHR039,WellSpring Pharmacy 39,Chain Pharmacy,"",0950600300393,15
+PHR027,WellSpring Pharmacy 27,Chain Pharmacy,"",0950600300270,6
+PHR047,Community Care Pharmacy 47,Independent Pharmacy,"",0950600300478,7
+PHR021,WellSpring Pharmacy 21,Chain Pharmacy,"",0950600300218,15
+PHR031,WellSpring Pharmacy 31,Chain Pharmacy,"",0950600300317,18
+PHR055,Community Care Pharmacy 55,Independent Pharmacy,"",0950600300553,16
+PHR044,Community Care Pharmacy 44,Independent Pharmacy,"",0950600300447,5
+PHR046,Community Care Pharmacy 46,Independent Pharmacy,"",0950600300461,10
+PHR014,WellSpring Pharmacy 14,Chain Pharmacy,"",0950600300140,11
+PHR059,Community Care Pharmacy 59,Independent Pharmacy,"",0950600300591,9
+PHR015,WellSpring Pharmacy 15,Chain Pharmacy,"",0950600300157,1
+PHR003,Clarity Medical Center Pharmacy 03,Hospital Pharmacy,HOSP003,0950600300034,15
+PHR020,WellSpring Pharmacy 20,Chain Pharmacy,"",0950600300201,17
+PHR060,Community Care Pharmacy 60,Independent Pharmacy,"",0950600300607,4
+PHR029,WellSpring Pharmacy 29,Chain Pharmacy,"",0950600300294,7
+PHR045,Community Care Pharmacy 45,Independent Pharmacy,"",0950600300454,6
+PHR010,Clarity Medical Center Pharmacy 10,Hospital Pharmacy,HOSP010,0950600300102,10
+PHR004,Clarity Medical Center Pharmacy 04,Hospital Pharmacy,HOSP004,0950600300041,2
+PHR016,WellSpring Pharmacy 16,Chain Pharmacy,"",0950600300164,13
+PHR017,WellSpring Pharmacy 17,Chain Pharmacy,"",0950600300171,3
+PHR001,Clarity Medical Center Pharmacy 01,Hospital Pharmacy,HOSP001,0950600300010,16
+PHR058,Community Care Pharmacy 58,Independent Pharmacy,"",0950600300584,2
+PHR051,Community Care Pharmacy 51,Independent Pharmacy,"",0950600300515,1
+PHR033,WellSpring Pharmacy 33,Chain Pharmacy,"",0950600300331,1
+PHR041,Community Care Pharmacy 41,Independent Pharmacy,"",0950600300416,9
+PHR018,WellSpring Pharmacy 18,Chain Pharmacy,"",0950600300188,14
+PHR032,WellSpring Pharmacy 32,Chain Pharmacy,"",0950600300324,11
+PHR022,WellSpring Pharmacy 22,Chain Pharmacy,"",0950600300225,2
+PHR049,Community Care Pharmacy 49,Independent Pharmacy,"",0950600300492,18
+PHR054,Community Care Pharmacy 54,Independent Pharmacy,"",0950600300546,14
+PHR053,Community Care Pharmacy 53,Independent Pharmacy,"",0950600300539,3
+PHR024,WellSpring Pharmacy 24,Chain Pharmacy,"",0950600300249,4

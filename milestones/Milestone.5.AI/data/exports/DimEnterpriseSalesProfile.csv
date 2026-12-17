@@ -1,0 +1,1960 @@
+SalesProfileKey,SalesChannel,PrescriptionRequiredFlag,CustomerSegment,PayerType,PaymentMethod,EcommerceDeliveryStatus,PromotionCode,SaleStatus
+0,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown,Unknown
+1,Ecommerce,N,Adult acute care,Cash,Card,Delivered,LOYALTY5,Completed
+2,Ecommerce,N,Adult acute care,Cash,Card,Delivered,No promotion,Completed
+3,Ecommerce,N,Adult acute care,Cash,Card,Delivered,No promotion,Partially returned
+4,Ecommerce,N,Adult acute care,Cash,Card,Delivered,ONLINE10,Completed
+5,Ecommerce,N,Adult acute care,Cash,Card,Delivered,SEASON5,Completed
+6,Ecommerce,N,Adult acute care,Cash,Card,Delivered,WELLNESS8,Completed
+7,Ecommerce,N,Adult acute care,Cash,Card,Returned to sender,LOYALTY5,Completed
+8,Ecommerce,N,Adult acute care,Cash,Card,Returned to sender,No promotion,Completed
+9,Ecommerce,N,Adult acute care,Cash,Card,Returned to sender,ONLINE10,Completed
+10,Ecommerce,N,Adult acute care,Cash,Card,Returned to sender,SEASON5,Completed
+11,Ecommerce,N,Adult acute care,Cash,Card,Returned to sender,WELLNESS8,Completed
+12,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+13,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,No promotion,Completed
+14,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,No promotion,Partially returned
+15,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+16,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,SEASON5,Completed
+17,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+18,Ecommerce,N,Adult acute care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+19,Ecommerce,N,Adult acute care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+20,Ecommerce,N,Adult acute care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+21,Ecommerce,N,Adult acute care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+22,Ecommerce,N,Adult acute care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+23,Ecommerce,N,Adult acute care,Government program,Card,Delivered,LOYALTY5,Completed
+24,Ecommerce,N,Adult acute care,Government program,Card,Delivered,No promotion,Completed
+25,Ecommerce,N,Adult acute care,Government program,Card,Delivered,No promotion,Partially returned
+26,Ecommerce,N,Adult acute care,Government program,Card,Delivered,ONLINE10,Completed
+27,Ecommerce,N,Adult acute care,Government program,Card,Delivered,SEASON5,Completed
+28,Ecommerce,N,Adult acute care,Government program,Card,Delivered,WELLNESS8,Completed
+29,Ecommerce,N,Adult acute care,Government program,Card,Returned to sender,LOYALTY5,Completed
+30,Ecommerce,N,Adult acute care,Government program,Card,Returned to sender,No promotion,Completed
+31,Ecommerce,N,Adult acute care,Government program,Card,Returned to sender,No promotion,Partially returned
+32,Ecommerce,N,Adult acute care,Government program,Card,Returned to sender,ONLINE10,Completed
+33,Ecommerce,N,Adult acute care,Government program,Card,Returned to sender,WELLNESS8,Completed
+34,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+35,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,No promotion,Completed
+36,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+37,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,SEASON5,Completed
+38,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+39,Ecommerce,N,Adult acute care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+40,Ecommerce,N,Adult acute care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+41,Ecommerce,N,Adult acute care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+42,Ecommerce,N,Adult acute care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+43,Ecommerce,N,Adult acute care,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+44,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,LOYALTY5,Completed
+45,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,No promotion,Completed
+46,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,No promotion,Partially returned
+47,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,ONLINE10,Completed
+48,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,SEASON5,Completed
+49,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,WELLNESS8,Completed
+50,Ecommerce,N,Adult acute care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+51,Ecommerce,N,Adult acute care,Insurance,Card,Returned to sender,No promotion,Completed
+52,Ecommerce,N,Adult acute care,Insurance,Card,Returned to sender,ONLINE10,Completed
+53,Ecommerce,N,Adult acute care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+54,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+55,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,No promotion,Completed
+56,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+57,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+58,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+59,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+60,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+61,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+62,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+63,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+64,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,LOYALTY5,Completed
+65,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,No promotion,Completed
+66,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,No promotion,Partially returned
+67,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,ONLINE10,Completed
+68,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,SEASON5,Completed
+69,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,WELLNESS8,Completed
+70,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,LOYALTY5,Completed
+71,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,No promotion,Completed
+72,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,No promotion,Partially returned
+73,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,ONLINE10,Completed
+74,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,SEASON5,Completed
+75,Ecommerce,N,Adult chronic care,Cash,Card,Returned to sender,WELLNESS8,Completed
+76,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+77,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,No promotion,Completed
+78,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,No promotion,Partially returned
+79,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+80,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,SEASON5,Completed
+81,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+82,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+83,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+84,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+85,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+86,Ecommerce,N,Adult chronic care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+87,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,LOYALTY5,Completed
+88,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,No promotion,Completed
+89,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,No promotion,Partially returned
+90,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,ONLINE10,Completed
+91,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,SEASON5,Completed
+92,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,WELLNESS8,Completed
+93,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,WELLNESS8,Partially returned
+94,Ecommerce,N,Adult chronic care,Government program,Card,Returned to sender,LOYALTY5,Completed
+95,Ecommerce,N,Adult chronic care,Government program,Card,Returned to sender,No promotion,Completed
+96,Ecommerce,N,Adult chronic care,Government program,Card,Returned to sender,ONLINE10,Completed
+97,Ecommerce,N,Adult chronic care,Government program,Card,Returned to sender,SEASON5,Completed
+98,Ecommerce,N,Adult chronic care,Government program,Card,Returned to sender,WELLNESS8,Completed
+99,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+100,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,No promotion,Completed
+101,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+102,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,SEASON5,Completed
+103,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+104,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+105,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+106,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+107,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+108,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+109,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+110,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,LOYALTY5,Completed
+111,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,No promotion,Completed
+112,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,No promotion,Partially returned
+113,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,ONLINE10,Completed
+114,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,SEASON5,Completed
+115,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,WELLNESS8,Completed
+116,Ecommerce,N,Adult chronic care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+117,Ecommerce,N,Adult chronic care,Insurance,Card,Returned to sender,No promotion,Completed
+118,Ecommerce,N,Adult chronic care,Insurance,Card,Returned to sender,ONLINE10,Completed
+119,Ecommerce,N,Adult chronic care,Insurance,Card,Returned to sender,SEASON5,Completed
+120,Ecommerce,N,Adult chronic care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+121,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+122,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,No promotion,Completed
+123,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+124,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+125,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+126,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+127,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+128,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+129,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+130,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+131,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+132,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+133,Ecommerce,N,General wellness,Cash,Card,Delivered,LOYALTY5,Completed
+134,Ecommerce,N,General wellness,Cash,Card,Delivered,No promotion,Completed
+135,Ecommerce,N,General wellness,Cash,Card,Delivered,No promotion,Partially returned
+136,Ecommerce,N,General wellness,Cash,Card,Delivered,ONLINE10,Completed
+137,Ecommerce,N,General wellness,Cash,Card,Delivered,SEASON5,Completed
+138,Ecommerce,N,General wellness,Cash,Card,Delivered,WELLNESS8,Completed
+139,Ecommerce,N,General wellness,Cash,Card,Returned to sender,LOYALTY5,Completed
+140,Ecommerce,N,General wellness,Cash,Card,Returned to sender,No promotion,Completed
+141,Ecommerce,N,General wellness,Cash,Card,Returned to sender,ONLINE10,Completed
+142,Ecommerce,N,General wellness,Cash,Card,Returned to sender,SEASON5,Completed
+143,Ecommerce,N,General wellness,Cash,Card,Returned to sender,WELLNESS8,Completed
+144,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+145,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,No promotion,Completed
+146,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,No promotion,Partially returned
+147,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,ONLINE10,Completed
+148,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,ONLINE10,Partially returned
+149,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,SEASON5,Completed
+150,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+151,Ecommerce,N,General wellness,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+152,Ecommerce,N,General wellness,Cash,Digital wallet,Returned to sender,No promotion,Completed
+153,Ecommerce,N,General wellness,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+154,Ecommerce,N,General wellness,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+155,Ecommerce,N,General wellness,Government program,Card,Delivered,LOYALTY5,Completed
+156,Ecommerce,N,General wellness,Government program,Card,Delivered,No promotion,Completed
+157,Ecommerce,N,General wellness,Government program,Card,Delivered,No promotion,Partially returned
+158,Ecommerce,N,General wellness,Government program,Card,Delivered,ONLINE10,Completed
+159,Ecommerce,N,General wellness,Government program,Card,Delivered,SEASON5,Completed
+160,Ecommerce,N,General wellness,Government program,Card,Delivered,WELLNESS8,Completed
+161,Ecommerce,N,General wellness,Government program,Card,Returned to sender,LOYALTY5,Completed
+162,Ecommerce,N,General wellness,Government program,Card,Returned to sender,No promotion,Completed
+163,Ecommerce,N,General wellness,Government program,Card,Returned to sender,ONLINE10,Completed
+164,Ecommerce,N,General wellness,Government program,Card,Returned to sender,WELLNESS8,Completed
+165,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+166,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,No promotion,Completed
+167,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,No promotion,Partially returned
+168,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,ONLINE10,Completed
+169,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,SEASON5,Completed
+170,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+171,Ecommerce,N,General wellness,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+172,Ecommerce,N,General wellness,Government program,Digital wallet,Returned to sender,No promotion,Completed
+173,Ecommerce,N,General wellness,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+174,Ecommerce,N,General wellness,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+175,Ecommerce,N,General wellness,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+176,Ecommerce,N,General wellness,Insurance,Card,Delivered,LOYALTY5,Completed
+177,Ecommerce,N,General wellness,Insurance,Card,Delivered,No promotion,Completed
+178,Ecommerce,N,General wellness,Insurance,Card,Delivered,No promotion,Partially returned
+179,Ecommerce,N,General wellness,Insurance,Card,Delivered,ONLINE10,Completed
+180,Ecommerce,N,General wellness,Insurance,Card,Delivered,SEASON5,Completed
+181,Ecommerce,N,General wellness,Insurance,Card,Delivered,WELLNESS8,Completed
+182,Ecommerce,N,General wellness,Insurance,Card,Returned to sender,LOYALTY5,Completed
+183,Ecommerce,N,General wellness,Insurance,Card,Returned to sender,No promotion,Completed
+184,Ecommerce,N,General wellness,Insurance,Card,Returned to sender,ONLINE10,Completed
+185,Ecommerce,N,General wellness,Insurance,Card,Returned to sender,SEASON5,Completed
+186,Ecommerce,N,General wellness,Insurance,Card,Returned to sender,WELLNESS8,Completed
+187,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+188,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,No promotion,Completed
+189,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+190,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+191,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,SEASON5,Completed
+192,Ecommerce,N,General wellness,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+193,Ecommerce,N,General wellness,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+194,Ecommerce,N,General wellness,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+195,Ecommerce,N,General wellness,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+196,Ecommerce,N,General wellness,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+197,Ecommerce,N,General wellness,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+198,Ecommerce,N,Pediatric household,Cash,Card,Delivered,LOYALTY5,Completed
+199,Ecommerce,N,Pediatric household,Cash,Card,Delivered,No promotion,Completed
+200,Ecommerce,N,Pediatric household,Cash,Card,Delivered,ONLINE10,Completed
+201,Ecommerce,N,Pediatric household,Cash,Card,Delivered,SEASON5,Completed
+202,Ecommerce,N,Pediatric household,Cash,Card,Delivered,WELLNESS8,Completed
+203,Ecommerce,N,Pediatric household,Cash,Card,Returned to sender,No promotion,Completed
+204,Ecommerce,N,Pediatric household,Cash,Card,Returned to sender,No promotion,Partially returned
+205,Ecommerce,N,Pediatric household,Cash,Card,Returned to sender,ONLINE10,Completed
+206,Ecommerce,N,Pediatric household,Cash,Card,Returned to sender,SEASON5,Completed
+207,Ecommerce,N,Pediatric household,Cash,Card,Returned to sender,WELLNESS8,Completed
+208,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+209,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,No promotion,Completed
+210,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,No promotion,Partially returned
+211,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,ONLINE10,Completed
+212,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,SEASON5,Completed
+213,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+214,Ecommerce,N,Pediatric household,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+215,Ecommerce,N,Pediatric household,Cash,Digital wallet,Returned to sender,No promotion,Completed
+216,Ecommerce,N,Pediatric household,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+217,Ecommerce,N,Pediatric household,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+218,Ecommerce,N,Pediatric household,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+219,Ecommerce,N,Pediatric household,Government program,Card,Delivered,LOYALTY5,Completed
+220,Ecommerce,N,Pediatric household,Government program,Card,Delivered,No promotion,Completed
+221,Ecommerce,N,Pediatric household,Government program,Card,Delivered,No promotion,Partially returned
+222,Ecommerce,N,Pediatric household,Government program,Card,Delivered,ONLINE10,Completed
+223,Ecommerce,N,Pediatric household,Government program,Card,Delivered,SEASON5,Completed
+224,Ecommerce,N,Pediatric household,Government program,Card,Delivered,WELLNESS8,Completed
+225,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,LOYALTY5,Completed
+226,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,No promotion,Completed
+227,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,No promotion,Partially returned
+228,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,ONLINE10,Completed
+229,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,SEASON5,Completed
+230,Ecommerce,N,Pediatric household,Government program,Card,Returned to sender,WELLNESS8,Completed
+231,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+232,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,No promotion,Completed
+233,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,No promotion,Partially returned
+234,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,ONLINE10,Completed
+235,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,ONLINE10,Partially returned
+236,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,SEASON5,Completed
+237,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+238,Ecommerce,N,Pediatric household,Government program,Digital wallet,Returned to sender,No promotion,Completed
+239,Ecommerce,N,Pediatric household,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+240,Ecommerce,N,Pediatric household,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+241,Ecommerce,N,Pediatric household,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+242,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,LOYALTY5,Completed
+243,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,No promotion,Completed
+244,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,No promotion,Partially returned
+245,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,ONLINE10,Completed
+246,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,SEASON5,Completed
+247,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,WELLNESS8,Completed
+248,Ecommerce,N,Pediatric household,Insurance,Card,Returned to sender,LOYALTY5,Completed
+249,Ecommerce,N,Pediatric household,Insurance,Card,Returned to sender,No promotion,Completed
+250,Ecommerce,N,Pediatric household,Insurance,Card,Returned to sender,ONLINE10,Completed
+251,Ecommerce,N,Pediatric household,Insurance,Card,Returned to sender,SEASON5,Completed
+252,Ecommerce,N,Pediatric household,Insurance,Card,Returned to sender,WELLNESS8,Completed
+253,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+254,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,No promotion,Completed
+255,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+256,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+257,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+258,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,SEASON5,Completed
+259,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+260,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+261,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+262,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+263,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+264,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+265,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,LOYALTY5,Completed
+266,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,LOYALTY5,Partially returned
+267,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,No promotion,Completed
+268,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,No promotion,Partially returned
+269,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,ONLINE10,Completed
+270,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,SEASON5,Completed
+271,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,WELLNESS8,Completed
+272,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,LOYALTY5,Completed
+273,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,No promotion,Completed
+274,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,No promotion,Partially returned
+275,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,ONLINE10,Completed
+276,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,SEASON5,Completed
+277,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,SEASON5,Partially returned
+278,Ecommerce,N,Senior chronic care,Cash,Card,Returned to sender,WELLNESS8,Completed
+279,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+280,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,No promotion,Completed
+281,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+282,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,SEASON5,Completed
+283,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+284,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+285,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+286,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+287,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+288,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+289,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,LOYALTY5,Completed
+290,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,No promotion,Completed
+291,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,No promotion,Partially returned
+292,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,ONLINE10,Completed
+293,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,SEASON5,Completed
+294,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,WELLNESS8,Completed
+295,Ecommerce,N,Senior chronic care,Government program,Card,Returned to sender,LOYALTY5,Completed
+296,Ecommerce,N,Senior chronic care,Government program,Card,Returned to sender,No promotion,Completed
+297,Ecommerce,N,Senior chronic care,Government program,Card,Returned to sender,ONLINE10,Completed
+298,Ecommerce,N,Senior chronic care,Government program,Card,Returned to sender,SEASON5,Completed
+299,Ecommerce,N,Senior chronic care,Government program,Card,Returned to sender,WELLNESS8,Completed
+300,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+301,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,No promotion,Completed
+302,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,No promotion,Partially returned
+303,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+304,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,SEASON5,Completed
+305,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+306,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+307,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+308,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+309,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+310,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+311,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,LOYALTY5,Completed
+312,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,No promotion,Completed
+313,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,ONLINE10,Completed
+314,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,ONLINE10,Partially returned
+315,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,SEASON5,Completed
+316,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,WELLNESS8,Completed
+317,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+318,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,No promotion,Completed
+319,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,No promotion,Partially returned
+320,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,ONLINE10,Completed
+321,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+322,Ecommerce,N,Senior chronic care,Insurance,Card,Returned to sender,WELLNESS8,Partially returned
+323,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+324,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,No promotion,Completed
+325,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+326,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+327,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+328,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+329,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+330,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Partially returned
+331,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+332,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+333,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+334,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+335,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,LOYALTY5,Completed
+336,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,No promotion,Completed
+337,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,No promotion,Partially returned
+338,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,ONLINE10,Completed
+339,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,SEASON5,Completed
+340,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,SEASON5,Partially returned
+341,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,WELLNESS8,Completed
+342,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,LOYALTY5,Completed
+343,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,LOYALTY5,Partially returned
+344,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,No promotion,Completed
+345,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,No promotion,Partially returned
+346,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,ONLINE10,Completed
+347,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,SEASON5,Completed
+348,Ecommerce,Y,Adult acute care,Cash,Card,Returned to sender,WELLNESS8,Completed
+349,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+350,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,LOYALTY5,Partially returned
+351,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,No promotion,Completed
+352,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,No promotion,Partially returned
+353,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+354,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,SEASON5,Completed
+355,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,SEASON5,Partially returned
+356,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+357,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,WELLNESS8,Partially returned
+358,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+359,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+360,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,No promotion,Partially returned
+361,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+362,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+363,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,SEASON5,Partially returned
+364,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+365,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,LOYALTY5,Completed
+366,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,LOYALTY5,Partially returned
+367,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,No promotion,Completed
+368,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,No promotion,Partially returned
+369,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,ONLINE10,Completed
+370,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,ONLINE10,Partially returned
+371,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,SEASON5,Completed
+372,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,WELLNESS8,Completed
+373,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,LOYALTY5,Completed
+374,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,LOYALTY5,Partially returned
+375,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,No promotion,Completed
+376,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,No promotion,Partially returned
+377,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,ONLINE10,Completed
+378,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,SEASON5,Completed
+379,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,WELLNESS8,Completed
+380,Ecommerce,Y,Adult acute care,Government program,Card,Returned to sender,WELLNESS8,Partially returned
+381,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+382,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,No promotion,Completed
+383,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,No promotion,Partially returned
+384,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+385,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,SEASON5,Completed
+386,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,SEASON5,Partially returned
+387,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+388,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,WELLNESS8,Partially returned
+389,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+390,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,LOYALTY5,Partially returned
+391,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+392,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+393,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+394,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+395,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+396,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,LOYALTY5,Completed
+397,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,LOYALTY5,Partially returned
+398,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,No promotion,Completed
+399,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,No promotion,Partially returned
+400,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,ONLINE10,Completed
+401,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,SEASON5,Completed
+402,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,SEASON5,Partially returned
+403,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,WELLNESS8,Completed
+404,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+405,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,No promotion,Completed
+406,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,No promotion,Partially returned
+407,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,ONLINE10,Completed
+408,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,ONLINE10,Partially returned
+409,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,SEASON5,Completed
+410,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,SEASON5,Partially returned
+411,Ecommerce,Y,Adult acute care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+412,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+413,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,No promotion,Completed
+414,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+415,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+416,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+417,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+418,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+419,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+420,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+421,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+422,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+423,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,ONLINE10,Partially returned
+424,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+425,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+426,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Partially returned
+427,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,LOYALTY5,Completed
+428,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,LOYALTY5,Partially returned
+429,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,No promotion,Completed
+430,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,No promotion,Partially returned
+431,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,ONLINE10,Completed
+432,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,ONLINE10,Partially returned
+433,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,SEASON5,Completed
+434,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,SEASON5,Partially returned
+435,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,WELLNESS8,Completed
+436,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,WELLNESS8,Partially returned
+437,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,LOYALTY5,Completed
+438,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,No promotion,Completed
+439,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,No promotion,Partially returned
+440,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,ONLINE10,Completed
+441,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,SEASON5,Completed
+442,Ecommerce,Y,Adult chronic care,Cash,Card,Returned to sender,WELLNESS8,Completed
+443,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+444,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,No promotion,Completed
+445,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,No promotion,Partially returned
+446,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+447,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,ONLINE10,Partially returned
+448,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,SEASON5,Completed
+449,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+450,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Partially returned
+451,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+452,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,LOYALTY5,Partially returned
+453,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+454,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,No promotion,Partially returned
+455,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+456,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Partially returned
+457,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+458,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+459,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,LOYALTY5,Completed
+460,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,LOYALTY5,Partially returned
+461,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,No promotion,Completed
+462,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,No promotion,Partially returned
+463,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,ONLINE10,Completed
+464,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,SEASON5,Completed
+465,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,WELLNESS8,Completed
+466,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,WELLNESS8,Partially returned
+467,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,LOYALTY5,Completed
+468,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,No promotion,Completed
+469,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,No promotion,Partially returned
+470,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,ONLINE10,Completed
+471,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,SEASON5,Completed
+472,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,WELLNESS8,Completed
+473,Ecommerce,Y,Adult chronic care,Government program,Card,Returned to sender,WELLNESS8,Partially returned
+474,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+475,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,No promotion,Completed
+476,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,No promotion,Partially returned
+477,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+478,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,ONLINE10,Partially returned
+479,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,SEASON5,Completed
+480,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,SEASON5,Partially returned
+481,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+482,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,WELLNESS8,Partially returned
+483,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+484,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+485,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+486,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+487,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+488,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+489,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,LOYALTY5,Completed
+490,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,LOYALTY5,Partially returned
+491,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,No promotion,Completed
+492,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,No promotion,Partially returned
+493,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,ONLINE10,Completed
+494,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,SEASON5,Completed
+495,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,SEASON5,Partially returned
+496,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,WELLNESS8,Completed
+497,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,WELLNESS8,Partially returned
+498,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+499,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,No promotion,Completed
+500,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,No promotion,Partially returned
+501,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,ONLINE10,Completed
+502,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,ONLINE10,Partially returned
+503,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,SEASON5,Completed
+504,Ecommerce,Y,Adult chronic care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+505,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+506,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,No promotion,Completed
+507,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+508,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+509,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+510,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,SEASON5,Partially returned
+511,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+512,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Partially returned
+513,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+514,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Partially returned
+515,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+516,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+517,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+518,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+519,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+520,Ecommerce,Y,General wellness,Cash,Card,Delivered,LOYALTY5,Completed
+521,Ecommerce,Y,General wellness,Cash,Card,Delivered,No promotion,Completed
+522,Ecommerce,Y,General wellness,Cash,Card,Delivered,No promotion,Partially returned
+523,Ecommerce,Y,General wellness,Cash,Card,Delivered,ONLINE10,Completed
+524,Ecommerce,Y,General wellness,Cash,Card,Delivered,ONLINE10,Partially returned
+525,Ecommerce,Y,General wellness,Cash,Card,Delivered,SEASON5,Completed
+526,Ecommerce,Y,General wellness,Cash,Card,Delivered,WELLNESS8,Completed
+527,Ecommerce,Y,General wellness,Cash,Card,Delivered,WELLNESS8,Partially returned
+528,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,LOYALTY5,Completed
+529,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,No promotion,Completed
+530,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,No promotion,Partially returned
+531,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,ONLINE10,Completed
+532,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,SEASON5,Completed
+533,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,SEASON5,Partially returned
+534,Ecommerce,Y,General wellness,Cash,Card,Returned to sender,WELLNESS8,Completed
+535,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+536,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,LOYALTY5,Partially returned
+537,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,No promotion,Completed
+538,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,No promotion,Partially returned
+539,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,ONLINE10,Completed
+540,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,ONLINE10,Partially returned
+541,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,SEASON5,Completed
+542,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,SEASON5,Partially returned
+543,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+544,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,WELLNESS8,Partially returned
+545,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+546,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,No promotion,Completed
+547,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,No promotion,Partially returned
+548,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+549,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+550,Ecommerce,Y,General wellness,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+551,Ecommerce,Y,General wellness,Government program,Card,Delivered,LOYALTY5,Completed
+552,Ecommerce,Y,General wellness,Government program,Card,Delivered,No promotion,Completed
+553,Ecommerce,Y,General wellness,Government program,Card,Delivered,No promotion,Partially returned
+554,Ecommerce,Y,General wellness,Government program,Card,Delivered,ONLINE10,Completed
+555,Ecommerce,Y,General wellness,Government program,Card,Delivered,SEASON5,Completed
+556,Ecommerce,Y,General wellness,Government program,Card,Delivered,SEASON5,Partially returned
+557,Ecommerce,Y,General wellness,Government program,Card,Delivered,WELLNESS8,Completed
+558,Ecommerce,Y,General wellness,Government program,Card,Delivered,WELLNESS8,Partially returned
+559,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,LOYALTY5,Completed
+560,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,No promotion,Completed
+561,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,No promotion,Partially returned
+562,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,ONLINE10,Completed
+563,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,SEASON5,Completed
+564,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,SEASON5,Partially returned
+565,Ecommerce,Y,General wellness,Government program,Card,Returned to sender,WELLNESS8,Completed
+566,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+567,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,No promotion,Completed
+568,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,No promotion,Partially returned
+569,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,ONLINE10,Completed
+570,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,ONLINE10,Partially returned
+571,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,SEASON5,Completed
+572,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,SEASON5,Partially returned
+573,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+574,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+575,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,No promotion,Completed
+576,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+577,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+578,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,ONLINE10,Partially returned
+579,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+580,Ecommerce,Y,General wellness,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+581,Ecommerce,Y,General wellness,Insurance,Card,Delivered,LOYALTY5,Completed
+582,Ecommerce,Y,General wellness,Insurance,Card,Delivered,LOYALTY5,Partially returned
+583,Ecommerce,Y,General wellness,Insurance,Card,Delivered,No promotion,Completed
+584,Ecommerce,Y,General wellness,Insurance,Card,Delivered,No promotion,Partially returned
+585,Ecommerce,Y,General wellness,Insurance,Card,Delivered,ONLINE10,Completed
+586,Ecommerce,Y,General wellness,Insurance,Card,Delivered,ONLINE10,Partially returned
+587,Ecommerce,Y,General wellness,Insurance,Card,Delivered,SEASON5,Completed
+588,Ecommerce,Y,General wellness,Insurance,Card,Delivered,SEASON5,Partially returned
+589,Ecommerce,Y,General wellness,Insurance,Card,Delivered,WELLNESS8,Completed
+590,Ecommerce,Y,General wellness,Insurance,Card,Delivered,WELLNESS8,Partially returned
+591,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,LOYALTY5,Completed
+592,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,No promotion,Completed
+593,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,No promotion,Partially returned
+594,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,ONLINE10,Completed
+595,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,ONLINE10,Partially returned
+596,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,SEASON5,Completed
+597,Ecommerce,Y,General wellness,Insurance,Card,Returned to sender,WELLNESS8,Completed
+598,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+599,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,No promotion,Completed
+600,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+601,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+602,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+603,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,SEASON5,Completed
+604,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,SEASON5,Partially returned
+605,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+606,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,WELLNESS8,Partially returned
+607,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+608,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+609,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+610,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+611,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,ONLINE10,Partially returned
+612,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+613,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+614,Ecommerce,Y,General wellness,Insurance,Digital wallet,Returned to sender,WELLNESS8,Partially returned
+615,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,LOYALTY5,Completed
+616,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,No promotion,Completed
+617,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,No promotion,Partially returned
+618,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,ONLINE10,Completed
+619,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,SEASON5,Completed
+620,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,SEASON5,Partially returned
+621,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,WELLNESS8,Completed
+622,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,WELLNESS8,Partially returned
+623,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,LOYALTY5,Completed
+624,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,LOYALTY5,Partially returned
+625,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,No promotion,Completed
+626,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,No promotion,Partially returned
+627,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,ONLINE10,Completed
+628,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,SEASON5,Completed
+629,Ecommerce,Y,Pediatric household,Cash,Card,Returned to sender,WELLNESS8,Completed
+630,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+631,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,LOYALTY5,Partially returned
+632,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,No promotion,Completed
+633,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,No promotion,Partially returned
+634,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,ONLINE10,Completed
+635,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,SEASON5,Completed
+636,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+637,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+638,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,No promotion,Completed
+639,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,No promotion,Partially returned
+640,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+641,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+642,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+643,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,LOYALTY5,Completed
+644,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,LOYALTY5,Partially returned
+645,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,No promotion,Completed
+646,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,No promotion,Partially returned
+647,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,ONLINE10,Completed
+648,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,SEASON5,Completed
+649,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,WELLNESS8,Completed
+650,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,WELLNESS8,Partially returned
+651,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,LOYALTY5,Completed
+652,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,No promotion,Completed
+653,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,No promotion,Partially returned
+654,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,ONLINE10,Completed
+655,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,ONLINE10,Partially returned
+656,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,SEASON5,Completed
+657,Ecommerce,Y,Pediatric household,Government program,Card,Returned to sender,WELLNESS8,Completed
+658,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+659,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,No promotion,Completed
+660,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,No promotion,Partially returned
+661,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,ONLINE10,Completed
+662,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,ONLINE10,Partially returned
+663,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,SEASON5,Completed
+664,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,SEASON5,Partially returned
+665,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+666,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+667,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,No promotion,Completed
+668,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+669,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+670,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+671,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+672,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,LOYALTY5,Completed
+673,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,LOYALTY5,Partially returned
+674,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,No promotion,Completed
+675,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,No promotion,Partially returned
+676,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,ONLINE10,Completed
+677,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,SEASON5,Completed
+678,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,WELLNESS8,Completed
+679,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,WELLNESS8,Partially returned
+680,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,LOYALTY5,Completed
+681,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,No promotion,Completed
+682,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,No promotion,Partially returned
+683,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,ONLINE10,Completed
+684,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,SEASON5,Completed
+685,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,SEASON5,Partially returned
+686,Ecommerce,Y,Pediatric household,Insurance,Card,Returned to sender,WELLNESS8,Completed
+687,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+688,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,LOYALTY5,Partially returned
+689,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,No promotion,Completed
+690,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+691,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+692,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,ONLINE10,Partially returned
+693,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,SEASON5,Completed
+694,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,SEASON5,Partially returned
+695,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+696,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,WELLNESS8,Partially returned
+697,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+698,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+699,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+700,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+701,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+702,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+703,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Returned to sender,WELLNESS8,Partially returned
+704,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,LOYALTY5,Completed
+705,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,LOYALTY5,Partially returned
+706,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,No promotion,Completed
+707,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,No promotion,Partially returned
+708,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,ONLINE10,Completed
+709,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,ONLINE10,Partially returned
+710,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,SEASON5,Completed
+711,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,WELLNESS8,Completed
+712,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,WELLNESS8,Partially returned
+713,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,LOYALTY5,Completed
+714,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,No promotion,Completed
+715,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,No promotion,Partially returned
+716,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,ONLINE10,Completed
+717,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,ONLINE10,Partially returned
+718,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,SEASON5,Completed
+719,Ecommerce,Y,Senior chronic care,Cash,Card,Returned to sender,WELLNESS8,Completed
+720,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,LOYALTY5,Completed
+721,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,LOYALTY5,Partially returned
+722,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,No promotion,Completed
+723,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,No promotion,Partially returned
+724,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,ONLINE10,Completed
+725,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,ONLINE10,Partially returned
+726,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,SEASON5,Completed
+727,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Completed
+728,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,WELLNESS8,Partially returned
+729,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,LOYALTY5,Completed
+730,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,No promotion,Completed
+731,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,No promotion,Partially returned
+732,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Completed
+733,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,ONLINE10,Partially returned
+734,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,SEASON5,Completed
+735,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Returned to sender,WELLNESS8,Completed
+736,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,LOYALTY5,Completed
+737,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,LOYALTY5,Partially returned
+738,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,No promotion,Completed
+739,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,No promotion,Partially returned
+740,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,ONLINE10,Completed
+741,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,ONLINE10,Partially returned
+742,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,SEASON5,Completed
+743,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,SEASON5,Partially returned
+744,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,WELLNESS8,Completed
+745,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,WELLNESS8,Partially returned
+746,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,LOYALTY5,Completed
+747,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,LOYALTY5,Partially returned
+748,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,No promotion,Completed
+749,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,No promotion,Partially returned
+750,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,ONLINE10,Completed
+751,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,SEASON5,Completed
+752,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,WELLNESS8,Completed
+753,Ecommerce,Y,Senior chronic care,Government program,Card,Returned to sender,WELLNESS8,Partially returned
+754,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,LOYALTY5,Completed
+755,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,No promotion,Completed
+756,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,No promotion,Partially returned
+757,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,ONLINE10,Completed
+758,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,ONLINE10,Partially returned
+759,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,SEASON5,Completed
+760,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,WELLNESS8,Completed
+761,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,LOYALTY5,Completed
+762,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,No promotion,Completed
+763,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,No promotion,Partially returned
+764,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,ONLINE10,Completed
+765,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,SEASON5,Completed
+766,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,WELLNESS8,Completed
+767,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Returned to sender,WELLNESS8,Partially returned
+768,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,LOYALTY5,Completed
+769,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,LOYALTY5,Partially returned
+770,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,No promotion,Completed
+771,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,No promotion,Partially returned
+772,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,ONLINE10,Completed
+773,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,ONLINE10,Partially returned
+774,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,SEASON5,Completed
+775,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,SEASON5,Partially returned
+776,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,WELLNESS8,Completed
+777,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,LOYALTY5,Completed
+778,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,No promotion,Completed
+779,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,No promotion,Partially returned
+780,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,ONLINE10,Completed
+781,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,SEASON5,Completed
+782,Ecommerce,Y,Senior chronic care,Insurance,Card,Returned to sender,WELLNESS8,Completed
+783,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,LOYALTY5,Completed
+784,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,LOYALTY5,Partially returned
+785,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,No promotion,Completed
+786,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,No promotion,Partially returned
+787,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,ONLINE10,Completed
+788,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,SEASON5,Completed
+789,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,SEASON5,Partially returned
+790,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Completed
+791,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,WELLNESS8,Partially returned
+792,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,LOYALTY5,Completed
+793,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Completed
+794,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,No promotion,Partially returned
+795,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,ONLINE10,Completed
+796,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,SEASON5,Completed
+797,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,SEASON5,Partially returned
+798,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Returned to sender,WELLNESS8,Completed
+799,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,LOYALTY5,Completed
+800,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,No promotion,Completed
+801,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,No promotion,Partially returned
+802,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,ONLINE10,Completed
+803,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,SEASON5,Completed
+804,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,WELLNESS8,Completed
+805,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,WELLNESS8,Partially returned
+806,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,LOYALTY5,Completed
+807,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+808,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,No promotion,Completed
+809,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,No promotion,Partially returned
+810,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,ONLINE10,Completed
+811,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,SEASON5,Completed
+812,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,SEASON5,Partially returned
+813,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,WELLNESS8,Completed
+814,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+815,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,No promotion,Completed
+816,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+817,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+818,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+819,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+820,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+821,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+822,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,LOYALTY5,Completed
+823,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,No promotion,Completed
+824,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,No promotion,Partially returned
+825,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,ONLINE10,Completed
+826,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,SEASON5,Completed
+827,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,WELLNESS8,Completed
+828,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,LOYALTY5,Completed
+829,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,No promotion,Completed
+830,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,No promotion,Partially returned
+831,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,ONLINE10,Completed
+832,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,ONLINE10,Partially returned
+833,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,SEASON5,Completed
+834,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,WELLNESS8,Completed
+835,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+836,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+837,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,No promotion,Completed
+838,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+839,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+840,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+841,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+842,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+843,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+844,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,LOYALTY5,Partially returned
+845,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,No promotion,Completed
+846,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+847,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+848,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+849,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+850,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+851,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+852,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+853,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+854,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+855,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+856,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+857,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+858,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+859,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+860,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+861,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+862,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,LOYALTY5,Completed
+863,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,No promotion,Completed
+864,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,No promotion,Partially returned
+865,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,ONLINE10,Completed
+866,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,SEASON5,Completed
+867,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,WELLNESS8,Completed
+868,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+869,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+870,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,No promotion,Completed
+871,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,No promotion,Partially returned
+872,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,ONLINE10,Completed
+873,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,SEASON5,Completed
+874,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+875,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+876,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+877,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+878,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+879,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+880,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+881,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+882,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,LOYALTY5,Completed
+883,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,No promotion,Completed
+884,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,No promotion,Partially returned
+885,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,ONLINE10,Completed
+886,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,SEASON5,Completed
+887,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,WELLNESS8,Completed
+888,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,WELLNESS8,Partially returned
+889,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,LOYALTY5,Completed
+890,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,No promotion,Completed
+891,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,No promotion,Partially returned
+892,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,ONLINE10,Completed
+893,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,ONLINE10,Partially returned
+894,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,SEASON5,Completed
+895,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,WELLNESS8,Completed
+896,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+897,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+898,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,No promotion,Completed
+899,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+900,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+901,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+902,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+903,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+904,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,LOYALTY5,Completed
+905,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,No promotion,Completed
+906,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,No promotion,Partially returned
+907,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,ONLINE10,Completed
+908,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,SEASON5,Completed
+909,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,SEASON5,Partially returned
+910,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,WELLNESS8,Completed
+911,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,LOYALTY5,Completed
+912,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+913,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,No promotion,Completed
+914,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,No promotion,Partially returned
+915,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,ONLINE10,Completed
+916,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,SEASON5,Completed
+917,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,WELLNESS8,Completed
+918,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+919,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+920,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,No promotion,Completed
+921,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+922,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+923,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+924,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+925,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+926,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+927,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,No promotion,Completed
+928,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+929,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+930,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+931,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+932,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+933,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+934,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+935,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+936,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+937,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+938,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+939,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+940,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+941,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+942,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+943,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,LOYALTY5,Completed
+944,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,No promotion,Completed
+945,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,No promotion,Partially returned
+946,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,ONLINE10,Completed
+947,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,SEASON5,Completed
+948,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,WELLNESS8,Completed
+949,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+950,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+951,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+952,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,No promotion,Completed
+953,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,No promotion,Partially returned
+954,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,ONLINE10,Completed
+955,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,SEASON5,Completed
+956,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,SEASON5,Partially returned
+957,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+958,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+959,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+960,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+961,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+962,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+963,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+964,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,LOYALTY5,Completed
+965,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,No promotion,Completed
+966,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,No promotion,Partially returned
+967,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,ONLINE10,Completed
+968,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,SEASON5,Completed
+969,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,WELLNESS8,Completed
+970,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,LOYALTY5,Completed
+971,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,No promotion,Completed
+972,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,No promotion,Partially returned
+973,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,ONLINE10,Completed
+974,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,SEASON5,Completed
+975,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,WELLNESS8,Completed
+976,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+977,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,No promotion,Completed
+978,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+979,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+980,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,SEASON5,Completed
+981,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+982,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,LOYALTY5,Completed
+983,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,No promotion,Completed
+984,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,No promotion,Partially returned
+985,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,ONLINE10,Completed
+986,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,SEASON5,Completed
+987,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,SEASON5,Partially returned
+988,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,WELLNESS8,Completed
+989,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,LOYALTY5,Completed
+990,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+991,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,No promotion,Completed
+992,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,No promotion,Partially returned
+993,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,ONLINE10,Completed
+994,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,SEASON5,Completed
+995,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,WELLNESS8,Completed
+996,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+997,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,No promotion,Completed
+998,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+999,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1000,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1001,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1002,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1003,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1004,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,LOYALTY5,Partially returned
+1005,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,No promotion,Completed
+1006,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1007,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1008,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1009,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1010,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1011,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1012,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1013,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1014,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1015,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1016,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1017,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1018,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1019,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1020,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1021,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1022,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,LOYALTY5,Completed
+1023,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,No promotion,Completed
+1024,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,No promotion,Partially returned
+1025,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,ONLINE10,Completed
+1026,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1027,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,SEASON5,Completed
+1028,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,WELLNESS8,Completed
+1029,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1030,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,No promotion,Completed
+1031,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,No promotion,Partially returned
+1032,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,ONLINE10,Completed
+1033,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1034,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,SEASON5,Completed
+1035,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1036,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1037,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1038,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1039,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1040,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1041,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1042,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1043,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,LOYALTY5,Completed
+1044,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,LOYALTY5,Partially returned
+1045,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,No promotion,Completed
+1046,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,No promotion,Partially returned
+1047,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,ONLINE10,Completed
+1048,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,SEASON5,Completed
+1049,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,WELLNESS8,Completed
+1050,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,LOYALTY5,Completed
+1051,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,No promotion,Completed
+1052,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,No promotion,Partially returned
+1053,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,ONLINE10,Completed
+1054,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,SEASON5,Completed
+1055,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,WELLNESS8,Completed
+1056,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1057,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1058,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,No promotion,Completed
+1059,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1060,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1061,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1062,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1063,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,LOYALTY5,Completed
+1064,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,No promotion,Completed
+1065,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,No promotion,Partially returned
+1066,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,ONLINE10,Completed
+1067,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,SEASON5,Completed
+1068,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,WELLNESS8,Completed
+1069,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1070,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,LOYALTY5,Completed
+1071,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1072,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,No promotion,Completed
+1073,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,No promotion,Partially returned
+1074,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,ONLINE10,Completed
+1075,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1076,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,SEASON5,Completed
+1077,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,WELLNESS8,Completed
+1078,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1079,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1080,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,No promotion,Completed
+1081,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1082,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1083,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1084,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1085,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1086,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,No promotion,Completed
+1087,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1088,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1089,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1090,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1091,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,WELLNESS8,Partially returned
+1092,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1093,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1094,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1095,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1096,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1097,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1098,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1099,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1100,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1101,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1102,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1103,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1104,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,LOYALTY5,Completed
+1105,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1106,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,No promotion,Completed
+1107,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,No promotion,Partially returned
+1108,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,ONLINE10,Completed
+1109,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,SEASON5,Completed
+1110,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,WELLNESS8,Completed
+1111,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1112,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,No promotion,Completed
+1113,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,No promotion,Partially returned
+1114,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,ONLINE10,Completed
+1115,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1116,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,SEASON5,Completed
+1117,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1118,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1119,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1120,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1121,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1122,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1123,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1124,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1125,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,LOYALTY5,Completed
+1126,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,No promotion,Completed
+1127,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,No promotion,Partially returned
+1128,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,ONLINE10,Completed
+1129,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,SEASON5,Completed
+1130,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,WELLNESS8,Completed
+1131,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,LOYALTY5,Completed
+1132,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,No promotion,Completed
+1133,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,No promotion,Partially returned
+1134,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,ONLINE10,Completed
+1135,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1136,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,SEASON5,Completed
+1137,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,WELLNESS8,Completed
+1138,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1139,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,No promotion,Completed
+1140,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1141,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1142,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1143,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1144,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1145,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,LOYALTY5,Completed
+1146,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1147,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,No promotion,Completed
+1148,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,No promotion,Partially returned
+1149,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,ONLINE10,Completed
+1150,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,SEASON5,Completed
+1151,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,SEASON5,Partially returned
+1152,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,WELLNESS8,Completed
+1153,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1154,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,LOYALTY5,Completed
+1155,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1156,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,No promotion,Completed
+1157,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,No promotion,Partially returned
+1158,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,ONLINE10,Completed
+1159,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,SEASON5,Completed
+1160,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,SEASON5,Partially returned
+1161,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,WELLNESS8,Completed
+1162,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1163,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1164,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,No promotion,Completed
+1165,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1166,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1167,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1168,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+1169,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1170,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1171,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1172,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,No promotion,Completed
+1173,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1174,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1175,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1176,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1177,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1178,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1179,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1180,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1181,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Partially returned
+1182,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1183,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1184,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1185,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1186,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1187,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1188,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1189,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,LOYALTY5,Completed
+1190,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1191,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,No promotion,Completed
+1192,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,No promotion,Partially returned
+1193,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,ONLINE10,Completed
+1194,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1195,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,SEASON5,Completed
+1196,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,SEASON5,Partially returned
+1197,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,WELLNESS8,Completed
+1198,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+1199,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1200,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,No promotion,Completed
+1201,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,No promotion,Partially returned
+1202,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,ONLINE10,Completed
+1203,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,SEASON5,Completed
+1204,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1205,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1206,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1207,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1208,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1209,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1210,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1211,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1212,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1213,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1214,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,LOYALTY5,Completed
+1215,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,LOYALTY5,Partially returned
+1216,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,No promotion,Completed
+1217,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,No promotion,Partially returned
+1218,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,ONLINE10,Completed
+1219,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,ONLINE10,Partially returned
+1220,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,SEASON5,Completed
+1221,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,SEASON5,Partially returned
+1222,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,WELLNESS8,Completed
+1223,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,WELLNESS8,Partially returned
+1224,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,LOYALTY5,Completed
+1225,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+1226,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,No promotion,Completed
+1227,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,No promotion,Partially returned
+1228,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,ONLINE10,Completed
+1229,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1230,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,SEASON5,Completed
+1231,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,SEASON5,Partially returned
+1232,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,WELLNESS8,Completed
+1233,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+1234,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1235,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1236,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,No promotion,Completed
+1237,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1238,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1239,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+1240,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1241,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,SEASON5,Partially returned
+1242,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1243,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1244,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,LOYALTY5,Completed
+1245,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1246,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,No promotion,Completed
+1247,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,No promotion,Partially returned
+1248,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,ONLINE10,Completed
+1249,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,ONLINE10,Partially returned
+1250,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,SEASON5,Completed
+1251,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,SEASON5,Partially returned
+1252,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,WELLNESS8,Completed
+1253,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1254,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,LOYALTY5,Completed
+1255,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1256,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,No promotion,Completed
+1257,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,No promotion,Partially returned
+1258,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,ONLINE10,Completed
+1259,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1260,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,SEASON5,Completed
+1261,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,SEASON5,Partially returned
+1262,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,WELLNESS8,Completed
+1263,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1264,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1265,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1266,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,No promotion,Completed
+1267,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1268,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1269,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1270,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1271,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+1272,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1273,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1274,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1275,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,No promotion,Completed
+1276,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1277,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1278,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,ONLINE10,Partially returned
+1279,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1280,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,SEASON5,Partially returned
+1281,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1282,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1283,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,LOYALTY5,Partially returned
+1284,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1285,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1286,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1287,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1288,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,SEASON5,Partially returned
+1289,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1290,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,WELLNESS8,Partially returned
+1291,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1292,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1293,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1294,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1295,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1296,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1297,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1298,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,LOYALTY5,Completed
+1299,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1300,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,No promotion,Completed
+1301,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,No promotion,Partially returned
+1302,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,ONLINE10,Completed
+1303,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1304,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,SEASON5,Completed
+1305,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,WELLNESS8,Completed
+1306,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+1307,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1308,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+1309,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,No promotion,Completed
+1310,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,No promotion,Partially returned
+1311,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,ONLINE10,Completed
+1312,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1313,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,SEASON5,Completed
+1314,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,SEASON5,Partially returned
+1315,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1316,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,WELLNESS8,Partially returned
+1317,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1318,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1319,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1320,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1321,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1322,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1323,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1324,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1325,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1326,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1327,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,LOYALTY5,Completed
+1328,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,LOYALTY5,Partially returned
+1329,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,No promotion,Completed
+1330,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,No promotion,Partially returned
+1331,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,ONLINE10,Completed
+1332,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,ONLINE10,Partially returned
+1333,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,SEASON5,Completed
+1334,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,SEASON5,Partially returned
+1335,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,WELLNESS8,Completed
+1336,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,WELLNESS8,Partially returned
+1337,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,LOYALTY5,Completed
+1338,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+1339,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,No promotion,Completed
+1340,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,No promotion,Partially returned
+1341,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,ONLINE10,Completed
+1342,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1343,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,SEASON5,Completed
+1344,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,SEASON5,Partially returned
+1345,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,WELLNESS8,Completed
+1346,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+1347,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1348,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1349,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,No promotion,Completed
+1350,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1351,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1352,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+1353,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1354,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,SEASON5,Partially returned
+1355,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1356,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1357,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,LOYALTY5,Completed
+1358,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1359,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,No promotion,Completed
+1360,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,No promotion,Partially returned
+1361,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,ONLINE10,Completed
+1362,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,ONLINE10,Partially returned
+1363,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,SEASON5,Completed
+1364,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,SEASON5,Partially returned
+1365,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,WELLNESS8,Completed
+1366,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1367,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,LOYALTY5,Completed
+1368,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1369,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,No promotion,Completed
+1370,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,No promotion,Partially returned
+1371,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,ONLINE10,Completed
+1372,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1373,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,SEASON5,Completed
+1374,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,SEASON5,Partially returned
+1375,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,WELLNESS8,Completed
+1376,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1377,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1378,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1379,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,No promotion,Completed
+1380,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1381,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1382,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1383,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1384,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+1385,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1386,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1387,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1388,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,LOYALTY5,Partially returned
+1389,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,No promotion,Completed
+1390,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1391,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1392,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1393,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,SEASON5,Partially returned
+1394,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1395,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Partially returned
+1396,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1397,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Partially returned
+1398,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1399,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1400,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1401,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Partially returned
+1402,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1403,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Partially returned
+1404,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1405,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Partially returned
+1406,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1407,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1408,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1409,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1410,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1411,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1412,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1413,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,LOYALTY5,Completed
+1414,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1415,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,No promotion,Completed
+1416,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,No promotion,Partially returned
+1417,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,ONLINE10,Completed
+1418,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1419,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,SEASON5,Completed
+1420,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,SEASON5,Partially returned
+1421,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,WELLNESS8,Completed
+1422,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1423,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+1424,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,No promotion,Completed
+1425,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,No promotion,Partially returned
+1426,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,ONLINE10,Completed
+1427,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1428,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,SEASON5,Completed
+1429,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,SEASON5,Partially returned
+1430,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1431,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,WELLNESS8,Partially returned
+1432,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1433,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1434,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1435,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1436,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1437,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1438,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1439,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1440,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1441,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1442,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,LOYALTY5,Completed
+1443,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,LOYALTY5,Partially returned
+1444,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,No promotion,Completed
+1445,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,No promotion,Partially returned
+1446,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,ONLINE10,Completed
+1447,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,ONLINE10,Partially returned
+1448,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,SEASON5,Completed
+1449,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,WELLNESS8,Completed
+1450,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,WELLNESS8,Partially returned
+1451,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,LOYALTY5,Completed
+1452,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+1453,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,No promotion,Completed
+1454,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,No promotion,Partially returned
+1455,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,ONLINE10,Completed
+1456,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1457,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,SEASON5,Completed
+1458,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,SEASON5,Partially returned
+1459,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,WELLNESS8,Completed
+1460,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+1461,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1462,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1463,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,No promotion,Completed
+1464,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1465,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1466,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+1467,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1468,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,SEASON5,Partially returned
+1469,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1470,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1471,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,LOYALTY5,Completed
+1472,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1473,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,No promotion,Completed
+1474,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,No promotion,Partially returned
+1475,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,ONLINE10,Completed
+1476,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,ONLINE10,Partially returned
+1477,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,SEASON5,Completed
+1478,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,SEASON5,Partially returned
+1479,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,WELLNESS8,Completed
+1480,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1481,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,LOYALTY5,Completed
+1482,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1483,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,No promotion,Completed
+1484,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,No promotion,Partially returned
+1485,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,ONLINE10,Completed
+1486,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1487,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,SEASON5,Completed
+1488,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,SEASON5,Partially returned
+1489,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,WELLNESS8,Completed
+1490,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1491,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1492,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1493,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,No promotion,Completed
+1494,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1495,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1496,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1497,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1498,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1499,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1500,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1501,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,LOYALTY5,Partially returned
+1502,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,No promotion,Completed
+1503,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1504,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1505,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,ONLINE10,Partially returned
+1506,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1507,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,SEASON5,Partially returned
+1508,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1509,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1510,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,LOYALTY5,Partially returned
+1511,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1512,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1513,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1514,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,ONLINE10,Partially returned
+1515,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1516,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1517,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,WELLNESS8,Partially returned
+1518,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1519,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1520,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1521,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1522,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1523,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1524,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,SEASON5,Partially returned
+1525,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1526,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1527,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,LOYALTY5,Completed
+1528,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1529,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,No promotion,Completed
+1530,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,No promotion,Partially returned
+1531,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,ONLINE10,Completed
+1532,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1533,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,SEASON5,Completed
+1534,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,SEASON5,Partially returned
+1535,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,WELLNESS8,Completed
+1536,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+1537,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1538,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+1539,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,No promotion,Completed
+1540,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,No promotion,Partially returned
+1541,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,ONLINE10,Completed
+1542,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1543,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,SEASON5,Completed
+1544,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,SEASON5,Partially returned
+1545,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1546,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,WELLNESS8,Partially returned
+1547,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1548,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1549,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1550,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1551,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1552,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1553,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1554,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1555,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1556,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1557,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,LOYALTY5,Completed
+1558,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,LOYALTY5,Partially returned
+1559,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,No promotion,Completed
+1560,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,No promotion,Partially returned
+1561,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,ONLINE10,Completed
+1562,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,ONLINE10,Partially returned
+1563,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,SEASON5,Completed
+1564,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,SEASON5,Partially returned
+1565,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,WELLNESS8,Completed
+1566,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,WELLNESS8,Partially returned
+1567,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,LOYALTY5,Completed
+1568,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+1569,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,No promotion,Completed
+1570,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,No promotion,Partially returned
+1571,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,ONLINE10,Completed
+1572,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1573,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,SEASON5,Completed
+1574,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,SEASON5,Partially returned
+1575,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,WELLNESS8,Completed
+1576,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+1577,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1578,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1579,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,No promotion,Completed
+1580,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1581,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1582,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+1583,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1584,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,SEASON5,Partially returned
+1585,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1586,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1587,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,LOYALTY5,Completed
+1588,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1589,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,No promotion,Completed
+1590,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,No promotion,Partially returned
+1591,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,ONLINE10,Completed
+1592,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,ONLINE10,Partially returned
+1593,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,SEASON5,Completed
+1594,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,SEASON5,Partially returned
+1595,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,WELLNESS8,Completed
+1596,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1597,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,LOYALTY5,Completed
+1598,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1599,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,No promotion,Completed
+1600,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,No promotion,Partially returned
+1601,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,ONLINE10,Completed
+1602,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1603,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,SEASON5,Completed
+1604,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,SEASON5,Partially returned
+1605,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,WELLNESS8,Completed
+1606,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1607,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1608,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1609,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,No promotion,Completed
+1610,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1611,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1612,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1613,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1614,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+1615,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1616,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1617,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1618,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,LOYALTY5,Partially returned
+1619,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,No promotion,Completed
+1620,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1621,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1622,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1623,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1624,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1625,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,LOYALTY5,Partially returned
+1626,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1627,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1628,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1629,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1630,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,SEASON5,Partially returned
+1631,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1632,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1633,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1634,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1635,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1636,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Partially returned
+1637,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1638,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1639,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,LOYALTY5,Completed
+1640,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1641,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,No promotion,Completed
+1642,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,No promotion,Partially returned
+1643,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,ONLINE10,Completed
+1644,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1645,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,SEASON5,Completed
+1646,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,SEASON5,Partially returned
+1647,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,WELLNESS8,Completed
+1648,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+1649,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1650,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+1651,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,No promotion,Completed
+1652,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,No promotion,Partially returned
+1653,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,ONLINE10,Completed
+1654,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1655,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,SEASON5,Completed
+1656,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,SEASON5,Partially returned
+1657,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1658,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,WELLNESS8,Partially returned
+1659,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1660,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1661,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1662,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1663,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1664,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1665,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1666,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1667,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1668,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1669,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,LOYALTY5,Completed
+1670,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,No promotion,Completed
+1671,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,No promotion,Partially returned
+1672,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,ONLINE10,Completed
+1673,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,ONLINE10,Partially returned
+1674,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,SEASON5,Completed
+1675,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,WELLNESS8,Completed
+1676,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,WELLNESS8,Partially returned
+1677,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,LOYALTY5,Completed
+1678,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,LOYALTY5,Partially returned
+1679,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,No promotion,Completed
+1680,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,No promotion,Partially returned
+1681,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,ONLINE10,Completed
+1682,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,ONLINE10,Partially returned
+1683,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,SEASON5,Completed
+1684,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,SEASON5,Partially returned
+1685,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,WELLNESS8,Completed
+1686,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,WELLNESS8,Partially returned
+1687,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Completed
+1688,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1689,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,No promotion,Completed
+1690,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,No promotion,Partially returned
+1691,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Completed
+1692,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,ONLINE10,Partially returned
+1693,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,SEASON5,Completed
+1694,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,SEASON5,Partially returned
+1695,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Completed
+1696,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1697,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,LOYALTY5,Completed
+1698,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,LOYALTY5,Partially returned
+1699,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,No promotion,Completed
+1700,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,No promotion,Partially returned
+1701,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,ONLINE10,Completed
+1702,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,ONLINE10,Partially returned
+1703,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,SEASON5,Completed
+1704,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,SEASON5,Partially returned
+1705,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,WELLNESS8,Completed
+1706,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,WELLNESS8,Partially returned
+1707,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,LOYALTY5,Completed
+1708,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,LOYALTY5,Partially returned
+1709,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,No promotion,Completed
+1710,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,No promotion,Partially returned
+1711,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,ONLINE10,Completed
+1712,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,ONLINE10,Partially returned
+1713,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,SEASON5,Completed
+1714,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,SEASON5,Partially returned
+1715,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,WELLNESS8,Completed
+1716,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,WELLNESS8,Partially returned
+1717,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Completed
+1718,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1719,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,No promotion,Completed
+1720,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,No promotion,Partially returned
+1721,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Completed
+1722,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,ONLINE10,Partially returned
+1723,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,SEASON5,Completed
+1724,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,SEASON5,Partially returned
+1725,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Completed
+1726,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1727,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,LOYALTY5,Completed
+1728,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,No promotion,Completed
+1729,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,No promotion,Partially returned
+1730,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,ONLINE10,Completed
+1731,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,ONLINE10,Partially returned
+1732,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,SEASON5,Completed
+1733,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,SEASON5,Partially returned
+1734,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Completed
+1735,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,WELLNESS8,Partially returned
+1736,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Completed
+1737,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,LOYALTY5,Partially returned
+1738,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,No promotion,Completed
+1739,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,No promotion,Partially returned
+1740,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Completed
+1741,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,ONLINE10,Partially returned
+1742,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Completed
+1743,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,SEASON5,Partially returned
+1744,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Completed
+1745,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,WELLNESS8,Partially returned
+1746,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Completed
+1747,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1748,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Completed
+1749,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,No promotion,Partially returned
+1750,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,ONLINE10,Completed
+1751,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Completed
+1752,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,SEASON5,Partially returned
+1753,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,WELLNESS8,Completed
+1754,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,LOYALTY5,Completed
+1755,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,LOYALTY5,Partially returned
+1756,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,No promotion,Completed
+1757,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,No promotion,Partially returned
+1758,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,ONLINE10,Completed
+1759,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,ONLINE10,Partially returned
+1760,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,SEASON5,Completed
+1761,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,SEASON5,Partially returned
+1762,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,WELLNESS8,Completed
+1763,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,WELLNESS8,Partially returned
+1764,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,LOYALTY5,Completed
+1765,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,LOYALTY5,Partially returned
+1766,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,No promotion,Completed
+1767,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,No promotion,Partially returned
+1768,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,ONLINE10,Completed
+1769,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,ONLINE10,Partially returned
+1770,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,SEASON5,Completed
+1771,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,SEASON5,Partially returned
+1772,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,WELLNESS8,Completed
+1773,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,WELLNESS8,Partially returned
+1774,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Completed
+1775,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,LOYALTY5,Partially returned
+1776,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,No promotion,Completed
+1777,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,No promotion,Partially returned
+1778,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Completed
+1779,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,ONLINE10,Partially returned
+1780,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Completed
+1781,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,SEASON5,Partially returned
+1782,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Completed
+1783,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,WELLNESS8,Partially returned
+1784,Ecommerce,N,Adult acute care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1785,Ecommerce,N,Adult acute care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1786,Ecommerce,N,Adult chronic care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1787,Ecommerce,N,Adult chronic care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1788,Ecommerce,N,General wellness,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1789,Ecommerce,N,Pediatric household,Cash,Card,Delivered,SYNTHETIC5,Completed
+1790,Ecommerce,N,Pediatric household,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1791,Ecommerce,N,Senior chronic care,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1792,Ecommerce,N,Senior chronic care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1793,Ecommerce,N,Senior chronic care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1794,Ecommerce,N,Senior chronic care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1795,Ecommerce,Y,Adult acute care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1796,Ecommerce,Y,Adult acute care,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1797,Ecommerce,Y,Adult acute care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1798,Ecommerce,Y,Adult acute care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1799,Ecommerce,Y,Adult acute care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1800,Ecommerce,Y,Adult chronic care,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1801,Ecommerce,Y,Adult chronic care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1802,Ecommerce,Y,Adult chronic care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1803,Ecommerce,Y,Adult chronic care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1804,Ecommerce,Y,Adult chronic care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1805,Ecommerce,Y,General wellness,Cash,Card,Delivered,SYNTHETIC5,Completed
+1806,Ecommerce,Y,General wellness,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1807,Ecommerce,Y,General wellness,Government program,Card,Delivered,SYNTHETIC5,Completed
+1808,Ecommerce,Y,General wellness,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1809,Ecommerce,Y,General wellness,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1810,Ecommerce,Y,Pediatric household,Cash,Card,Delivered,SYNTHETIC5,Completed
+1811,Ecommerce,Y,Pediatric household,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1812,Ecommerce,Y,Pediatric household,Government program,Card,Delivered,SYNTHETIC5,Completed
+1813,Ecommerce,Y,Pediatric household,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1814,Ecommerce,Y,Pediatric household,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1815,Ecommerce,Y,Pediatric household,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1816,Ecommerce,Y,Senior chronic care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1817,Ecommerce,Y,Senior chronic care,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1818,Ecommerce,Y,Senior chronic care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1819,Ecommerce,Y,Senior chronic care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1820,Ecommerce,Y,Senior chronic care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1821,Ecommerce,Y,Senior chronic care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1822,Physical Pharmacy,N,Adult acute care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1823,Physical Pharmacy,N,Adult acute care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1824,Physical Pharmacy,N,Adult acute care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1825,Physical Pharmacy,N,Adult acute care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1826,Physical Pharmacy,N,Adult acute care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1827,Physical Pharmacy,N,Adult acute care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1828,Physical Pharmacy,N,Adult acute care,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1829,Physical Pharmacy,N,Adult acute care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1830,Physical Pharmacy,N,Adult acute care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1831,Physical Pharmacy,N,Adult acute care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1832,Physical Pharmacy,N,Adult chronic care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1833,Physical Pharmacy,N,Adult chronic care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1834,Physical Pharmacy,N,Adult chronic care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1835,Physical Pharmacy,N,Adult chronic care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1836,Physical Pharmacy,N,Adult chronic care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1837,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1838,Physical Pharmacy,N,Adult chronic care,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1839,Physical Pharmacy,N,Adult chronic care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1840,Physical Pharmacy,N,Adult chronic care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1841,Physical Pharmacy,N,Adult chronic care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1842,Physical Pharmacy,N,General wellness,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1843,Physical Pharmacy,N,General wellness,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1844,Physical Pharmacy,N,General wellness,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1845,Physical Pharmacy,N,General wellness,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1846,Physical Pharmacy,N,General wellness,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1847,Physical Pharmacy,N,General wellness,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1848,Physical Pharmacy,N,General wellness,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1849,Physical Pharmacy,N,General wellness,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1850,Physical Pharmacy,N,General wellness,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1851,Physical Pharmacy,N,Pediatric household,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1852,Physical Pharmacy,N,Pediatric household,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1853,Physical Pharmacy,N,Pediatric household,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1854,Physical Pharmacy,N,Pediatric household,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1855,Physical Pharmacy,N,Pediatric household,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1856,Physical Pharmacy,N,Pediatric household,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1857,Physical Pharmacy,N,Pediatric household,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1858,Physical Pharmacy,N,Pediatric household,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1859,Physical Pharmacy,N,Pediatric household,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1860,Physical Pharmacy,N,Senior chronic care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1861,Physical Pharmacy,N,Senior chronic care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1862,Physical Pharmacy,N,Senior chronic care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1863,Physical Pharmacy,N,Senior chronic care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1864,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1865,Physical Pharmacy,N,Senior chronic care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1866,Physical Pharmacy,N,Senior chronic care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1867,Physical Pharmacy,N,Senior chronic care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1868,Physical Pharmacy,Y,Adult acute care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1869,Physical Pharmacy,Y,Adult acute care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1870,Physical Pharmacy,Y,Adult acute care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1871,Physical Pharmacy,Y,Adult acute care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1872,Physical Pharmacy,Y,Adult acute care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1873,Physical Pharmacy,Y,Adult acute care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1874,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1875,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1876,Physical Pharmacy,Y,Adult acute care,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1877,Physical Pharmacy,Y,Adult acute care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1878,Physical Pharmacy,Y,Adult acute care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1879,Physical Pharmacy,Y,Adult acute care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1880,Physical Pharmacy,Y,Adult chronic care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1881,Physical Pharmacy,Y,Adult chronic care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1882,Physical Pharmacy,Y,Adult chronic care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1883,Physical Pharmacy,Y,Adult chronic care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1884,Physical Pharmacy,Y,Adult chronic care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1885,Physical Pharmacy,Y,Adult chronic care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1886,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1887,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1888,Physical Pharmacy,Y,Adult chronic care,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1889,Physical Pharmacy,Y,Adult chronic care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1890,Physical Pharmacy,Y,Adult chronic care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1891,Physical Pharmacy,Y,Adult chronic care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1892,Physical Pharmacy,Y,General wellness,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1893,Physical Pharmacy,Y,General wellness,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1894,Physical Pharmacy,Y,General wellness,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1895,Physical Pharmacy,Y,General wellness,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1896,Physical Pharmacy,Y,General wellness,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1897,Physical Pharmacy,Y,General wellness,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1898,Physical Pharmacy,Y,General wellness,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1899,Physical Pharmacy,Y,General wellness,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1900,Physical Pharmacy,Y,General wellness,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1901,Physical Pharmacy,Y,General wellness,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1902,Physical Pharmacy,Y,General wellness,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1903,Physical Pharmacy,Y,General wellness,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1904,Physical Pharmacy,Y,Pediatric household,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1905,Physical Pharmacy,Y,Pediatric household,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1906,Physical Pharmacy,Y,Pediatric household,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1907,Physical Pharmacy,Y,Pediatric household,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1908,Physical Pharmacy,Y,Pediatric household,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1909,Physical Pharmacy,Y,Pediatric household,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1910,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1911,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1912,Physical Pharmacy,Y,Pediatric household,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1913,Physical Pharmacy,Y,Pediatric household,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1914,Physical Pharmacy,Y,Pediatric household,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1915,Physical Pharmacy,Y,Pediatric household,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1916,Physical Pharmacy,Y,Senior chronic care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1917,Physical Pharmacy,Y,Senior chronic care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1918,Physical Pharmacy,Y,Senior chronic care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1919,Physical Pharmacy,Y,Senior chronic care,Government program,Card,Not applicable,SYNTHETIC5,Completed
+1920,Physical Pharmacy,Y,Senior chronic care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1921,Physical Pharmacy,Y,Senior chronic care,Government program,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1922,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1923,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1924,Physical Pharmacy,Y,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1925,Physical Pharmacy,Y,Senior chronic care,Insurance,Card,Not applicable,SYNTHETIC5,Completed
+1926,Physical Pharmacy,Y,Senior chronic care,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1927,Physical Pharmacy,Y,Senior chronic care,Insurance,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1928,Ecommerce,N,Adult acute care,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1929,Ecommerce,N,Adult acute care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1930,Ecommerce,N,Adult chronic care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1931,Ecommerce,N,Adult chronic care,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1932,Ecommerce,N,General wellness,Cash,Card,Delivered,SYNTHETIC5,Completed
+1933,Ecommerce,N,General wellness,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1934,Ecommerce,N,Pediatric household,Government program,Card,Delivered,SYNTHETIC5,Completed
+1935,Ecommerce,N,Pediatric household,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1936,Ecommerce,N,Pediatric household,Insurance,Digital wallet,Delivered,SYNTHETIC5,Completed
+1937,Ecommerce,Y,Adult chronic care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1938,Ecommerce,Y,General wellness,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1939,Physical Pharmacy,N,Adult acute care,Government program,Cash,Not applicable,SYNTHETIC5,Completed
+1940,Physical Pharmacy,N,Adult acute care,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed
+1941,Physical Pharmacy,N,Adult chronic care,Cash,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1942,Physical Pharmacy,N,General wellness,Insurance,Cash,Not applicable,SYNTHETIC5,Completed
+1943,Physical Pharmacy,N,Pediatric household,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1944,Physical Pharmacy,N,Pediatric household,Hospital formulary,Card,Not applicable,SYNTHETIC5,Completed
+1945,Physical Pharmacy,N,Senior chronic care,Cash,Card,Not applicable,SYNTHETIC5,Completed
+1946,Physical Pharmacy,N,Senior chronic care,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1947,Physical Pharmacy,N,Senior chronic care,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1948,Ecommerce,N,Adult chronic care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1949,Ecommerce,N,Senior chronic care,Cash,Card,Delivered,SYNTHETIC5,Completed
+1950,Ecommerce,N,Senior chronic care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1951,Ecommerce,Y,Adult acute care,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1952,Physical Pharmacy,N,General wellness,Cash,Cash,Not applicable,SYNTHETIC5,Completed
+1953,Ecommerce,N,Adult acute care,Cash,Digital wallet,Delivered,SYNTHETIC5,Completed
+1954,Ecommerce,N,Adult acute care,Government program,Card,Delivered,SYNTHETIC5,Completed
+1955,Ecommerce,N,General wellness,Government program,Digital wallet,Delivered,SYNTHETIC5,Completed
+1956,Ecommerce,N,Pediatric household,Insurance,Card,Delivered,SYNTHETIC5,Completed
+1957,Physical Pharmacy,N,General wellness,Hospital formulary,Insurance claim,Not applicable,SYNTHETIC5,Completed
+1958,Physical Pharmacy,N,Pediatric household,Hospital formulary,Cash,Not applicable,SYNTHETIC5,Completed

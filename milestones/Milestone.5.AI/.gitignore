@@ -1,0 +1,7 @@
+data/runtime/
+data/exports/*.csv
+!data/exports/.gitkeep
+*.duckdb*
+tmp/
+__pycache__/
+*.pyc
